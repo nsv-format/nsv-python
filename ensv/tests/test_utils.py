@@ -1,0 +1,31 @@
+SAMPLES_DATA = {
+    'empty': [],
+    'empty_one': [[]],
+    'empty_two': [[], []],
+    'empty_three': [[], [], []],
+    'basic': [["a", "b", "c"], ["d", "e", "f"]],
+    'comments': [["# This is a comment", "// Another comment", "-- And another"], ["---"], ["r1c1", "r1c2"], ["r2c1", "r2c2"]],
+    'empty_fields': [["r1c1", "", "r1c3"], ["r2c1", "", "r2c3"]],
+    'empty_sequence': [["r1c1", "r1c2"], [], ["r3c1", "r3c2"]],
+    'empty_sequence_end': [["r1c1", "r1c2"], ["r2c1", "r2c2"], []],
+    'empty_sequence_start': [[], ["r2c1", "r2c2"], ["r3c1", "r3c2"]],
+    'special_chars': [
+        ["field with spaces", "field,with,commas", "field\twith\ttabs"],
+        ["field\"with\"quotes", "field'with'quotes", "field\\with\\backslashes"],
+        ["field\nwith\nnewlines", "field, just field"],
+    ],
+    'multiple_empty_sequences': [
+        [],
+        ["r2c1", "r2c2"],
+        [],
+        [],
+        ["r5c1", "r5c2", "r5c3"],
+        [],
+    ],
+    'multiline_encoded': [["line1\nline2", "r1c2", "r1c3"], ["anotherline1\nline2\nline3", "r2c2"]],
+    'escape_edge_cases': [
+        ["\\n", "\\\n", "\\\\n"],
+        ["\\\\", "\n\n"],
+    ],
+    'one_one': [['']],
+}

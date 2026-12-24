@@ -1,7 +1,7 @@
 import io
 import unittest
 
-from nsv.ensv import Reader, Writer
+from ensv import Reader, Writer
 
 
 class TestReader(unittest.TestCase):

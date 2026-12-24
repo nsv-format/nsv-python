@@ -1,6 +1,6 @@
 import unittest
 
-from nsv.ensv import lift, unlift
+from ensv import lift, unlift
 from nsv.util import escape_seqseq, spill
 from test_utils import SAMPLES_DATA
 
