@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ensv"
+version = "0.0.1"
+description = "Python implementation of the ENSV (Extended NSV) metadata layer"
+readme = "README.md"
+authors = [{name = "naming"}]
+requires-python = ">=3.6"
+dependencies = ["nsv>=0.2.4"]
+keywords = ["ensv", "nsv", "data", "format", "parser"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.6",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/nsv-format/nsv-python"
+"Bug Reports" = "https://github.com/nsv-format/nsv-python/issues"
+Source = "https://github.com/nsv-format/nsv-python"

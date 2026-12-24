@@ -1,6 +1,6 @@
 import os
 
-from setuptools import setup, find_packages
+from setuptools import setup
 
 build_rust = os.environ.get("NSV_BUILD_RUST", "0") == "1"
 if build_rust:
@@ -14,7 +14,7 @@ else:
 setup(
     name="nsv",
     version="0.2.4",
-    packages=find_packages(exclude=["tests", "tests.*"]),
+    packages=["nsv"],
     description="Python implementation of the NSV (Newline-Separated Values) format",
     long_description=open("README.md").read(),
     long_description_content_type="text/markdown",
