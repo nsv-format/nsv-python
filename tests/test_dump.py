@@ -1,3 +1,4 @@
+import enum
 import os
 import unittest
 from io import StringIO
@@ -29,6 +30,33 @@ class TestDump(unittest.TestCase):
         for name, data in SAMPLES_DATA.items():
             with self.subTest(name=name):
                 self.assertEqual(nsv.dumps(data), nsv.dump(data, StringIO()).getvalue())
+
+    def _assert_both(self, expected, data):
+        self.assertEqual(expected, nsv.dumps(data))
+        self.assertEqual(expected, nsv.dump(data, StringIO()).getvalue())
+
+    def test_string_enum(self):
+        """Cells are written as their text, even if they format differently."""
+        class Color(str, enum.Enum):
+            RED = 'red'
+
+        self._assert_both('red\n\n', [[Color.RED]])
+
+    def test_falsy_row(self):
+        """Truthiness of a row says nothing about it being empty, e.g. numpy.array([''])."""
+        class FalsyRow(list):
+            def __bool__(self):
+                return False
+
+        self._assert_both('\\\n\n', [FalsyRow([''])])
+
+    def test_non_string_cell(self):
+        for cell in (['a'], [], ('a',), 1, None, b'a'):
+            with self.subTest(cell=cell):
+                with self.assertRaises(TypeError):
+                    nsv.dumps([[cell]])
+                with self.assertRaises(TypeError):
+                    nsv.dump([[cell]], StringIO())
 
 
 if __name__ == '__main__':
