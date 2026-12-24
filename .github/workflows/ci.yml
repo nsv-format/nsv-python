@@ -10,6 +10,9 @@ jobs:
     strategy:
       matrix:
         python-version: ['3.8', '3.9', '3.10', '3.11', '3.12', '3.13', '3.14']
+        backend: [pure, rust]
+    env:
+      NSV_BUILD_RUST: ${{ matrix.backend == 'rust' && '1' || '0' }}
 
     steps:
     - uses: actions/checkout@v4
@@ -24,6 +27,11 @@ jobs:
         python -m pip install --upgrade pip
         pip install -e ".[pandas]"
         pip install -e ./ensv
+
+    # nsv silently falls back to pure Python if the extension is broken
+    - name: Check that Rust is in use
+      if: matrix.backend == 'rust'
+      run: python -c "import nsv._rust"
 
     - name: Run tests
       run: |

@@ -5,6 +5,8 @@ build-backend = "setuptools.build_meta"
 [tool.cibuildwheel]
 build = "cp312-*"
 environment = { NSV_BUILD_RUST = "1" }
+# All but test_pandas, pandas has no wheels for some of the platforms
+test-command = 'python -c "import nsv._rust" && python -m unittest discover -s {project}/tests -p "test_[!p]*.py" -v'
 
 [tool.cibuildwheel.linux]
 archs = ["auto64"]
