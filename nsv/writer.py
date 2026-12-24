@@ -5,10 +5,9 @@ class Writer:
         self._file_obj = file_obj
 
     def write_row(self, row: Iterable[str]):
-        if row:
-            chunk = ''.join(f'{Writer.escape(cell)}\n' for cell in row)
-            self._file_obj.write(chunk)
-        self._file_obj.write('\n')
+        lines = [Writer.escape(cell) for cell in row]
+        lines.append('\n')  # join terminates the cells, this terminates the row
+        self._file_obj.write('\n'.join(lines))
 
     def write_rows(self, rows: Iterable[Iterable[str]]):
         for row in rows:

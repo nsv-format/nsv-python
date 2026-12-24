@@ -36,7 +36,8 @@ def dumps(data: Iterable[Iterable[str]]) -> str:
         for cell in row:
             lines.append(Writer.escape(cell))
         lines.append('')
-    return ''.join(f'{line}\n' for line in lines)
+    lines.append('')  # so that join terminates the last line, too
+    return '\n'.join(lines)
 
 # Try to use fast Rust implementation if available
 try:
