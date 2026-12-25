@@ -1,3 +1,5 @@
+import os
+import tempfile
 import unittest
 from io import StringIO
 
@@ -167,6 +169,15 @@ class TestToNsv(unittest.TestCase):
         nsv_str = df.to_nsv()
         rows = nsv.loads(nsv_str)
         self.assertEqual(rows[1], [''])
+
+    def test_file_newlines_untouched(self):
+        df = pd.DataFrame([['a\rb', 'c'], ['d', 'e\r\nf']])
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, 'cr.nsv')
+            df.to_nsv(path)
+            with open(path, 'rb') as f:
+                self.assertEqual(f.read(), b'a\rb\nc\n\nd\ne\r\\nf\n\n')
+            pd.testing.assert_frame_equal(df, pd.read_nsv(path))
 
 
 if __name__ == '__main__':

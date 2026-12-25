@@ -33,7 +33,7 @@ def patch_pandas():
 
     def read_nsv(filepath_or_buffer, dtype=None, **kwargs):
         if isinstance(filepath_or_buffer, str):
-            with open(filepath_or_buffer, 'r') as f:
+            with open(filepath_or_buffer, 'r', newline='') as f:  # CR is data
                 data = load(f)
         else:
             data = load(filepath_or_buffer)
@@ -51,7 +51,7 @@ def patch_pandas():
         if path_or_buf is None:
             return dumps(data)
         elif isinstance(path_or_buf, str):
-            with open(path_or_buf, 'w') as f:
+            with open(path_or_buf, 'w', newline='') as f:
                 dump(data, f)
         else:
             dump(data, path_or_buf)
