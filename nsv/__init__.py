@@ -46,7 +46,9 @@ def patch_pandas():
         return df
 
     def to_nsv(self, path_or_buf=None, **kwargs):
-        data = [['' if pd.isna(v) else str(v) for v in row] for row in self.values]
+        # Not self.values, that would cast all columns to a common dtype
+        cols = [self.iloc[:, i].array for i in range(self.shape[1])]
+        data = [['' if pd.isna(v) else str(v) for v in row] for row in zip(*cols)] if cols else [[]] * len(self)
 
         if path_or_buf is None:
             return dumps(data)

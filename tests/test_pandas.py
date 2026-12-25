@@ -170,6 +170,16 @@ class TestToNsv(unittest.TestCase):
         rows = nsv.loads(nsv_str)
         self.assertEqual(rows[1], [''])
 
+    def test_integers_next_to_floats(self):
+        # 2**53 + 1 is the first integer float64 cannot represent
+        df = pd.DataFrame({0: [2**53 + 1, 2], 1: [0.5, 1.5]})
+        nsv_str = df.to_nsv()
+        self.assertEqual(nsv.loads(nsv_str), [['9007199254740993', '0.5'], ['2', '1.5']])
+        pd.testing.assert_frame_equal(df, pd.read_nsv(StringIO(nsv_str)))
+
+    def test_no_columns(self):
+        self.assertEqual(pd.DataFrame(index=range(2)).to_nsv(), '\n\n')
+
     def test_file_newlines_untouched(self):
         df = pd.DataFrame([['a\rb', 'c'], ['d', 'e\r\nf']])
         with tempfile.TemporaryDirectory() as d:
