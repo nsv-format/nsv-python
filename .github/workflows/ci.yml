@@ -29,9 +29,8 @@ jobs:
         pip install -e ./ensv
 
     # nsv silently falls back to pure Python if the extension is broken
-    - name: Check that Rust is in use
-      if: matrix.backend == 'rust'
-      run: python -c "import nsv._rust"
+    - name: Check the backend
+      run: python tests/check_backend.py ${{ matrix.backend }}
 
     - name: Run tests
       run: |
