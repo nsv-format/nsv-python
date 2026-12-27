@@ -11,6 +11,11 @@ jobs:
       matrix:
         python-version: ['3.8', '3.9', '3.10', '3.11', '3.12', '3.13', '3.14']
         backend: [pure, rust]
+        pandas: ['pandas']
+        include:
+          - python-version: '3.8'
+            backend: pure
+            pandas: 'pandas==1.4.*'  # the floor in setup.py
     env:
       NSV_BUILD_RUST: ${{ matrix.backend == 'rust' && '1' || '0' }}
 
@@ -25,7 +30,7 @@ jobs:
     - name: Install package
       run: |
         python -m pip install --upgrade pip
-        pip install -e ".[pandas]"
+        pip install -e ".[pandas]" "${{ matrix.pandas }}"
         pip install -e ./ensv
 
     # nsv silently falls back to pure Python if the extension is broken

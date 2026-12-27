@@ -1,3 +1,5 @@
+import os
+import tempfile
 import unittest
 from io import StringIO
 
@@ -139,6 +141,11 @@ class TestReadNsvDtype(unittest.TestCase):
         self.assertTrue(pd.api.types.is_float_dtype(df[0]))
         self.assertFalse(pd.api.types.is_numeric_dtype(df[1]))
 
+    def test_dtype_nullable_integer(self):
+        # pandas < 1.4 cannot cast strings to Int64
+        df = pd.read_nsv(StringIO(nsv.dumps([['9007199254740993'], ['2']])), dtype='Int64')
+        self.assertEqual(df[0].tolist(), [2**53 + 1, 2])
+
 
 class TestToNsv(unittest.TestCase):
     """to_nsv should handle non-string types gracefully."""
@@ -167,6 +174,25 @@ class TestToNsv(unittest.TestCase):
         nsv_str = df.to_nsv()
         rows = nsv.loads(nsv_str)
         self.assertEqual(rows[1], [''])
+
+    def test_integers_next_to_floats(self):
+        # 2**53 + 1 is the first integer float64 cannot represent
+        df = pd.DataFrame({0: [2**53 + 1, 2], 1: [0.5, 1.5]})
+        nsv_str = df.to_nsv()
+        self.assertEqual(nsv.loads(nsv_str), [['9007199254740993', '0.5'], ['2', '1.5']])
+        pd.testing.assert_frame_equal(df, pd.read_nsv(StringIO(nsv_str)))
+
+    def test_no_columns(self):
+        self.assertEqual(pd.DataFrame(index=range(2)).to_nsv(), '\n\n')
+
+    def test_file_newlines_untouched(self):
+        df = pd.DataFrame([['a\rb', 'c'], ['d', 'e\r\nf']])
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, 'cr.nsv')
+            df.to_nsv(path)
+            with open(path, 'rb') as f:
+                self.assertEqual(f.read(), b'a\rb\nc\n\nd\ne\r\\nf\n\n')
+            pd.testing.assert_frame_equal(df, pd.read_nsv(path))
 
 
 if __name__ == '__main__':
