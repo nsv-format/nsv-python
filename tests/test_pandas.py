@@ -163,6 +163,11 @@ class TestToNsv(unittest.TestCase):
         df2 = pd.read_nsv(StringIO(nsv_str))
         pd.testing.assert_frame_equal(df, df2)
 
+    def test_roundtrip_floats_exact(self):
+        df = pd.DataFrame({0: np.random.RandomState(0).rand(1000)})
+        df2 = pd.read_nsv(StringIO(df.to_nsv()))
+        self.assertEqual(df[0].tolist(), df2[0].tolist())
+
     def test_roundtrip_mixed(self):
         df = pd.DataFrame({0: [1, 2], 1: ['x', 'y']})
         nsv_str = df.to_nsv()

@@ -22,7 +22,10 @@ def patch_pandas():
 
         converted = pd.to_numeric(col_na, errors='coerce')
         if not (converted.isna() & col_na.notna()).any():
-            return converted
+            try:  # to_numeric can be a few ULPs off, astype is exact
+                return col_na.astype(float) if converted.dtype == float else converted
+            except ValueError:
+                pass  # to_numeric in pandas < 3.1 accepts some non-numbers, like '1.0\0'
 
         non_na = col_na.dropna()
         if len(non_na) > 0 and non_na.str.lower().isin(bool_values).all():
