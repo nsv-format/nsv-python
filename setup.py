@@ -45,7 +45,7 @@ setup(
     python_requires=">=3.8",
     install_requires=[],
     extras_require={
-        "pandas": ["pandas"],
+        "pandas": ["pandas>=1.4"],
     },
     rust_extensions=rust_extensions,
     options=options,
