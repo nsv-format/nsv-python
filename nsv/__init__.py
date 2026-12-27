@@ -49,10 +49,12 @@ def patch_pandas():
                 df[col] = _infer_column(df[col])
         return df
 
-    def to_nsv(self, path_or_buf=None, encoding='utf-8', **kwargs):
+    def to_nsv(self, path_or_buf=None, encoding='utf-8', header=False):
         # Not self.values, that would cast all columns to a common dtype
         cols = [self.iloc[:, i].array for i in range(self.shape[1])]
         data = [['' if pd.isna(v) else str(v) for v in row] for row in zip(*cols)] if cols else [[]] * len(self)
+        if header:
+            data.insert(0, [str(name) for name in self.columns])
 
         if path_or_buf is None:
             return dumps(data)
