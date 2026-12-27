@@ -207,6 +207,15 @@ class TestToNsv(unittest.TestCase):
         self.assertEqual(nsv.loads(nsv_str), [['9007199254740993', '0.5'], ['2', '1.5']])
         pd.testing.assert_frame_equal(df, pd.read_nsv(StringIO(nsv_str)))
 
+    def test_header(self):
+        df = pd.DataFrame({'a': ['x'], 1: [2]})
+        self.assertEqual(nsv.loads(df.to_nsv()), [['x', '2']])
+        self.assertEqual(nsv.loads(df.to_nsv(header=True)), [['a', '1'], ['x', '2']])
+        self.assertEqual(nsv.loads(df[:0].to_nsv(header=True)), [['a', '1']])
+
+    def test_unknown_argument_raises(self):
+        self.assertRaises(TypeError, pd.DataFrame().to_nsv, sep=',')
+
     def test_no_columns(self):
         self.assertEqual(pd.DataFrame(index=range(2)).to_nsv(), '\n\n')
 
