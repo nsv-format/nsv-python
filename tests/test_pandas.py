@@ -1,4 +1,4 @@
-import os
+import pathlib
 import tempfile
 import unittest
 from io import StringIO
@@ -188,7 +188,7 @@ class TestToNsv(unittest.TestCase):
     def test_file_newlines_untouched(self):
         df = pd.DataFrame([['a\rb', 'c'], ['d', 'e\r\nf']])
         with tempfile.TemporaryDirectory() as d:
-            path = os.path.join(d, 'cr.nsv')
+            path = pathlib.Path(d, 'cr.nsv')
             df.to_nsv(path)
             with open(path, 'rb') as f:
                 self.assertEqual(f.read(), b'a\rb\nc\n\nd\ne\r\\nf\n\n')
