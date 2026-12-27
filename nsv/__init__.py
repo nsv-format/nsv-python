@@ -35,6 +35,17 @@ def patch_pandas():
 
         return col_na
 
+    def _cast_column(col, dtype):
+        dtype = pd.api.types.pandas_dtype(dtype)
+        col = col.where(~col.isin(STR_NA_VALUES))
+        if dtype.kind == 'f':
+            return col.astype(float).astype(dtype)
+        if dtype.kind not in 'biu':
+            return col.astype(dtype).where(col.notna())
+        nullable = pd.Series([], dtype=dtype).convert_dtypes().dtype
+        array = nullable.construct_array_type()._from_sequence_of_strings(col, dtype=nullable)
+        return pd.Series(array, index=col.index).astype(dtype)
+
     def read_nsv(filepath_or_buffer, dtype=None, encoding='utf-8', **kwargs):
         if isinstance(filepath_or_buffer, (str, PathLike)):
             with open(filepath_or_buffer, 'r', encoding=encoding, newline='') as f:  # CR is data
@@ -42,11 +53,9 @@ def patch_pandas():
         else:
             data = load(filepath_or_buffer)
         df = pd.DataFrame(data)
-        if dtype is not None:
-            df = df.astype(dtype)
-        else:
-            for col in df.columns:
-                df[col] = _infer_column(df[col])
+        for col in df.columns:
+            target = dtype.get(col) if isinstance(dtype, dict) else dtype
+            df[col] = _infer_column(df[col]) if target is None else _cast_column(df[col], target)
         return df
 
     def to_nsv(self, path_or_buf=None, encoding='utf-8', **kwargs):
