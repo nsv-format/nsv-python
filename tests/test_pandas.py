@@ -141,6 +141,11 @@ class TestReadNsvDtype(unittest.TestCase):
         self.assertTrue(pd.api.types.is_float_dtype(df[0]))
         self.assertFalse(pd.api.types.is_numeric_dtype(df[1]))
 
+    def test_dtype_nullable_integer(self):
+        # pandas < 1.4 cannot cast strings to Int64
+        df = pd.read_nsv(StringIO(nsv.dumps([['9007199254740993'], ['2']])), dtype='Int64')
+        self.assertEqual(df[0].tolist(), [2**53 + 1, 2])
+
 
 class TestToNsv(unittest.TestCase):
     """to_nsv should handle non-string types gracefully."""
