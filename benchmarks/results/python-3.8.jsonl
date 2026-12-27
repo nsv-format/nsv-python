@@ -1,0 +1,433 @@
+{"python": "3.8.20 (default, Oct  2 2024, 16:34:12) \n[Clang 18.1.8 ]", "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.2.5", "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz", "cores": 4, "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)", "nsv": "0.2.4", "commit": "aab0e44", "extension": "/tmp/claude-0/s/668573297207/scratchpad/bv/3.8/lib/python3.8/site-packages/nsv/_rust.abi3.so", "started": "2026-12-27T23:12:16Z", "blocks": 9}
+{"block": 0, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 15618964.0, "loops": 2, "wall": 13998069.0, "cpu": 14001374.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 89247335.0, "loops": 1, "wall": 84519806.0, "cpu": 84501453.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, borrowing", "first": 8873366.0, "loops": 3, "wall": 6778548.0, "cpu": 11688676.666666666, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 83928705.0, "loops": 1, "wall": 81825962.0, "cpu": 81833763.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "Reader", "first": 91374765.0, "loops": 1, "wall": 90447415.0, "cpu": 90454892.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 10359979.0, "loops": 4, "wall": 6995194.75, "cpu": 11521967.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, 1 thread", "first": 12496672.0, "loops": 3, "wall": 9408051.0, "cpu": 9409810.666666666, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 9199402.0, "loops": 4, "wall": 6761347.0, "cpu": 11351189.5, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, no Python objects", "first": 4763933.0, "loops": 7, "wall": 3630789.285714286, "cpu": 8478324.285714285, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 32664015.0, "loops": 1, "wall": 30196763.0, "cpu": 30202215.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, borrowing", "first": 13638198.0, "loops": 2, "wall": 10684372.0, "cpu": 13147087.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, 1 thread", "first": 17699534.0, "loops": 2, "wall": 13901269.0, "cpu": 13904240.5, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "Reader", "first": 46917671.0, "loops": 1, "wall": 43909193.0, "cpu": 43913934.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "csv", "first": 21229057.0, "loops": 1, "wall": 24477049.0, "cpu": 24482774.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure", "first": 32175076.0, "loops": 1, "wall": 30774145.0, "cpu": 30780177.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, no Python objects", "first": 7677534.0, "loops": 4, "wall": 7087307.5, "cpu": 9548595.25, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust", "first": 16209224.0, "loops": 2, "wall": 12964158.0, "cpu": 15480593.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 15812723.0, "loops": 1, "wall": 14050585.0, "cpu": 16433685.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 15077589.0, "loops": 2, "wall": 13012163.0, "cpu": 13010069.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, conversion only", "first": 10635127.0, "loops": 3, "wall": 9704022.333333334, "cpu": 9691875.666666666, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 20111217.0, "loops": 1, "wall": 19841650.0, "cpu": 19845885.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "csv", "first": 17057408.0, "loops": 1, "wall": 17092953.0, "cpu": 17097331.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "Writer", "first": 23281264.0, "loops": 1, "wall": 22081264.0, "cpu": 22087790.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure", "first": 21045102.0, "loops": 1, "wall": 20580670.0, "cpu": 20401945.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust", "first": 15238079.0, "loops": 2, "wall": 13211769.0, "cpu": 13215791.5, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure", "first": 30328951.0, "loops": 1, "wall": 26531194.0, "cpu": 26537813.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "plain", "size": 1048576, "arm": "Reader", "first": 46244962.0, "loops": 1, "wall": 42985923.0, "cpu": 42992299.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "plain", "size": 1048576, "arm": "csv", "first": 25137685.0, "loops": 1, "wall": 22467022.0, "cpu": 22471791.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, 1 thread", "first": 26011743.0, "loops": 1, "wall": 22681673.0, "cpu": 22687176.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 38174453.0, "loops": 1, "wall": 48474544.0, "cpu": 48472731.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 24811667.0, "loops": 1, "wall": 20476972.0, "cpu": 24124688.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust", "first": 25883600.0, "loops": 1, "wall": 19819437.0, "cpu": 23282598.0, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, no Python objects", "first": 10351571.0, "loops": 3, "wall": 8499475.666666666, "cpu": 11828264.333333334, "steal": 0.0}
+{"block": 0, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, borrowing", "first": 20023728.0, "loops": 2, "wall": 17421473.5, "cpu": 20915719.5, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 8823624.0, "loops": 3, "wall": 7195973.0, "cpu": 7198068.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 28475313.0, "loops": 1, "wall": 28129551.0, "cpu": 28138639.0, "steal": 0.0056}
+{"block": 0, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 9096517.0, "loops": 3, "wall": 7338615.666666667, "cpu": 7341317.333333333, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "Writer", "first": 15628811.0, "loops": 2, "wall": 15778243.5, "cpu": 15726804.5, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 13791683.0, "loops": 2, "wall": 13504168.5, "cpu": 13507291.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, conversion only", "first": 3982704.0, "loops": 7, "wall": 3417014.5714285714, "cpu": 3417789.4285714286, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 15077264.0, "loops": 2, "wall": 14329844.5, "cpu": 14328820.5, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust", "first": 15849137.0, "loops": 2, "wall": 12436881.5, "cpu": 12440134.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, conversion only", "first": 8609450.0, "loops": 3, "wall": 7499958.666666667, "cpu": 7502191.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 15464721.0, "loops": 2, "wall": 14462674.5, "cpu": 14463009.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 11874376.0, "loops": 3, "wall": 8568400.0, "cpu": 8570465.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure", "first": 15665242.0, "loops": 2, "wall": 14983230.0, "cpu": 14987294.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "csv", "first": 17214334.0, "loops": 2, "wall": 16392759.5, "cpu": 16396279.0, "steal": 0.0}
+{"block": 0, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "Writer", "first": 16352706.0, "loops": 2, "wall": 15763241.0, "cpu": 15765765.5, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "Reader", "first": 47750839.0, "loops": 1, "wall": 44625894.0, "cpu": 44631991.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 32790791.0, "loops": 1, "wall": 30502418.0, "cpu": 30507706.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, borrowing", "first": 12775754.0, "loops": 2, "wall": 10005469.5, "cpu": 12462507.5, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure", "first": 34331419.0, "loops": 1, "wall": 29928646.0, "cpu": 29934750.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "csv", "first": 21884358.0, "loops": 1, "wall": 19240310.0, "cpu": 19244047.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 16921385.0, "loops": 2, "wall": 13276850.0, "cpu": 15651522.5, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, no Python objects", "first": 8503087.0, "loops": 4, "wall": 6835675.25, "cpu": 9259197.5, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust", "first": 15689307.0, "loops": 2, "wall": 13064825.5, "cpu": 15512690.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, 1 thread", "first": 17734693.0, "loops": 2, "wall": 14102970.0, "cpu": 14105454.5, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 13646135.0, "loops": 2, "wall": 13080269.5, "cpu": 13082030.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 14907496.0, "loops": 2, "wall": 13954365.5, "cpu": 13956978.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "Writer", "first": 15863510.0, "loops": 2, "wall": 15706882.5, "cpu": 15709530.5, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 8830810.0, "loops": 3, "wall": 7227112.0, "cpu": 7228325.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 14624537.0, "loops": 2, "wall": 13796234.5, "cpu": 13798056.5, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 8858628.0, "loops": 3, "wall": 7098502.666666667, "cpu": 7101393.666666667, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, conversion only", "first": 3941912.0, "loops": 7, "wall": 3353243.1428571427, "cpu": 3353122.285714286, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, 1 thread", "first": 26156723.0, "loops": 1, "wall": 21336974.0, "cpu": 21341615.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure", "first": 28679732.0, "loops": 1, "wall": 25765884.0, "cpu": 25769720.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "plain", "size": 1048576, "arm": "Reader", "first": 44948420.0, "loops": 1, "wall": 42786290.0, "cpu": 42792644.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust", "first": 23795735.0, "loops": 1, "wall": 19116318.0, "cpu": 22587972.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "plain", "size": 1048576, "arm": "csv", "first": 24960715.0, "loops": 1, "wall": 22271322.0, "cpu": 22275859.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 22950954.0, "loops": 1, "wall": 18505365.0, "cpu": 21984158.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, no Python objects", "first": 10290790.0, "loops": 3, "wall": 9574105.333333334, "cpu": 12889927.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, borrowing", "first": 21284687.0, "loops": 1, "wall": 22451439.0, "cpu": 26478379.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 39096563.0, "loops": 1, "wall": 26568743.0, "cpu": 26574615.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, 1 thread", "first": 13628768.0, "loops": 2, "wall": 9509949.5, "cpu": 9512195.5, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 15663316.0, "loops": 2, "wall": 14190804.5, "cpu": 14193225.5, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 111568377.0, "loops": 1, "wall": 81756519.0, "cpu": 81765031.0, "steal": 0.0038}
+{"block": 1, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "Reader", "first": 94439924.0, "loops": 1, "wall": 91005698.0, "cpu": 90989105.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 9123084.0, "loops": 4, "wall": 6959395.25, "cpu": 11905147.25, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 87758804.0, "loops": 1, "wall": 84928936.0, "cpu": 84927412.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 13131296.0, "loops": 3, "wall": 7101847.666666667, "cpu": 12317329.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, borrowing", "first": 11164298.0, "loops": 3, "wall": 8199886.333333333, "cpu": 13872712.0, "steal": 0.0}
+{"block": 1, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, no Python objects", "first": 7370975.0, "loops": 5, "wall": 4615255.2, "cpu": 10434447.6, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 19694404.0, "loops": 1, "wall": 19681433.0, "cpu": 19685586.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "Writer", "first": 22562513.0, "loops": 1, "wall": 21949336.0, "cpu": 21911572.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "csv", "first": 17320912.0, "loops": 1, "wall": 17196045.0, "cpu": 17200092.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 16734298.0, "loops": 2, "wall": 13244188.0, "cpu": 13247242.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust", "first": 15963930.0, "loops": 2, "wall": 13312055.5, "cpu": 13314751.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, conversion only", "first": 11181890.0, "loops": 2, "wall": 9664683.5, "cpu": 9667003.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure", "first": 19665932.0, "loops": 1, "wall": 20042372.0, "cpu": 20035847.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust", "first": 11722025.0, "loops": 3, "wall": 8542323.666666666, "cpu": 8544219.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, conversion only", "first": 8757725.0, "loops": 3, "wall": 7457345.666666667, "cpu": 7459091.666666667, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 11424547.0, "loops": 3, "wall": 8411928.0, "cpu": 8413998.666666666, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure", "first": 14149404.0, "loops": 2, "wall": 13947357.5, "cpu": 13950376.5, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "csv", "first": 16238908.0, "loops": 2, "wall": 15833664.5, "cpu": 15835825.0, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 14260016.0, "loops": 2, "wall": 13817603.0, "cpu": 13820131.5, "steal": 0.0}
+{"block": 1, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "Writer", "first": 17123224.0, "loops": 2, "wall": 16258836.0, "cpu": 16245012.5, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 15828889.0, "loops": 2, "wall": 14938905.0, "cpu": 14943433.5, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "Writer", "first": 16854554.0, "loops": 2, "wall": 15476468.5, "cpu": 15479910.5, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 9644911.0, "loops": 3, "wall": 7369905.0, "cpu": 7371988.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 9334516.0, "loops": 3, "wall": 6957575.333333333, "cpu": 6959277.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, conversion only", "first": 3869696.0, "loops": 7, "wall": 3445489.0, "cpu": 3446007.5714285714, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 15107559.0, "loops": 2, "wall": 13892953.0, "cpu": 13890806.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 24559848.0, "loops": 1, "wall": 19248220.0, "cpu": 19241398.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 15505197.0, "loops": 2, "wall": 12828359.0, "cpu": 15520451.5, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, 1 thread", "first": 18102907.0, "loops": 2, "wall": 14150918.5, "cpu": 14153743.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 32927171.0, "loops": 1, "wall": 30901006.0, "cpu": 30906925.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure", "first": 32672926.0, "loops": 1, "wall": 30829832.0, "cpu": 30836290.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust", "first": 15388546.0, "loops": 2, "wall": 13819215.5, "cpu": 16121270.5, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, no Python objects", "first": 7482321.0, "loops": 4, "wall": 6469606.75, "cpu": 8889508.5, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, borrowing", "first": 12956114.0, "loops": 2, "wall": 10693673.5, "cpu": 13222649.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "csv", "first": 21373724.0, "loops": 1, "wall": 20409265.0, "cpu": 20413407.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "Reader", "first": 48080034.0, "loops": 1, "wall": 45223513.0, "cpu": 45177102.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, 1 thread", "first": 16936034.0, "loops": 2, "wall": 13464440.0, "cpu": 13469259.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 8496256.0, "loops": 3, "wall": 7233108.666666667, "cpu": 12171534.333333334, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 9211583.0, "loops": 4, "wall": 6665964.5, "cpu": 11631279.25, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 84897243.0, "loops": 1, "wall": 82851343.0, "cpu": 82859842.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 15455136.0, "loops": 2, "wall": 14000974.5, "cpu": 14004077.5, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 83293604.0, "loops": 1, "wall": 82293175.0, "cpu": 82301135.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, no Python objects", "first": 4429497.0, "loops": 7, "wall": 4216398.428571428, "cpu": 9176861.285714285, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, borrowing", "first": 8488903.0, "loops": 3, "wall": 7124608.666666667, "cpu": 12210600.333333334, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "Reader", "first": 94356448.0, "loops": 1, "wall": 88577606.0, "cpu": 88518764.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, borrowing", "first": 19780599.0, "loops": 2, "wall": 14557560.0, "cpu": 18017670.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 23598937.0, "loops": 1, "wall": 21475362.0, "cpu": 24922297.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure", "first": 31882260.0, "loops": 1, "wall": 27627313.0, "cpu": 27635020.0, "steal": 0.0099}
+{"block": 2, "operation": "loads", "input": "plain", "size": 1048576, "arm": "Reader", "first": 48918314.0, "loops": 1, "wall": 45954915.0, "cpu": 45961854.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, no Python objects", "first": 10633812.0, "loops": 3, "wall": 9544278.333333334, "cpu": 13061267.666666666, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "plain", "size": 1048576, "arm": "csv", "first": 26716612.0, "loops": 1, "wall": 23886124.0, "cpu": 23893773.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust", "first": 24391341.0, "loops": 1, "wall": 24573288.0, "cpu": 29029348.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, 1 thread", "first": 28611422.0, "loops": 1, "wall": 24784004.0, "cpu": 24740965.0, "steal": 0.0}
+{"block": 2, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 30271779.0, "loops": 1, "wall": 27492813.0, "cpu": 27381321.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, conversion only", "first": 15601593.0, "loops": 2, "wall": 15938493.5, "cpu": 15943251.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 15675570.0, "loops": 2, "wall": 13721966.5, "cpu": 13675260.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust", "first": 16136301.0, "loops": 2, "wall": 14177502.5, "cpu": 14112215.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure", "first": 20589525.0, "loops": 1, "wall": 20887785.0, "cpu": 20893740.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "Writer", "first": 23147480.0, "loops": 1, "wall": 23787556.0, "cpu": 23796390.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 20885504.0, "loops": 1, "wall": 21093569.0, "cpu": 21100837.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "csv", "first": 17420752.0, "loops": 1, "wall": 17423031.0, "cpu": 17427774.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust", "first": 13705147.0, "loops": 3, "wall": 9033078.666666666, "cpu": 8966870.666666666, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 12820876.0, "loops": 3, "wall": 8601237.0, "cpu": 8575073.333333334, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, conversion only", "first": 12437847.0, "loops": 2, "wall": 11352990.5, "cpu": 11357014.5, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "Writer", "first": 17441820.0, "loops": 1, "wall": 17895885.0, "cpu": 17902292.0, "steal": 0.0103}
+{"block": 2, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 29307929.0, "loops": 1, "wall": 26487743.0, "cpu": 26097713.0, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "csv", "first": 16803230.0, "loops": 2, "wall": 16238787.0, "cpu": 16237282.5, "steal": 0.0}
+{"block": 2, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure", "first": 15119671.0, "loops": 2, "wall": 14190397.5, "cpu": 14182905.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 20230375.0, "loops": 1, "wall": 16687962.0, "cpu": 19948330.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, no Python objects", "first": 8312080.0, "loops": 3, "wall": 7423967.666666667, "cpu": 10280446.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "Reader", "first": 49050298.0, "loops": 1, "wall": 45566247.0, "cpu": 45544566.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 34056157.0, "loops": 1, "wall": 31320897.0, "cpu": 31327467.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "csv", "first": 22161554.0, "loops": 1, "wall": 26382260.0, "cpu": 26280887.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure", "first": 65489526.0, "loops": 1, "wall": 31324958.0, "cpu": 31332163.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, borrowing", "first": 14959605.0, "loops": 2, "wall": 12497277.0, "cpu": 15340359.5, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust", "first": 18935042.0, "loops": 2, "wall": 14658467.5, "cpu": 17634493.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, 1 thread", "first": 20568195.0, "loops": 2, "wall": 16226222.5, "cpu": 16230397.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 31184817.0, "loops": 1, "wall": 27862586.0, "cpu": 27851268.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "plain", "size": 1048576, "arm": "Reader", "first": 48323153.0, "loops": 1, "wall": 43398495.0, "cpu": 43405834.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, 1 thread", "first": 29144749.0, "loops": 1, "wall": 23776362.0, "cpu": 23782996.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, borrowing", "first": 19575656.0, "loops": 1, "wall": 16328799.0, "cpu": 19970802.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust", "first": 25914634.0, "loops": 1, "wall": 20331307.0, "cpu": 24176916.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "plain", "size": 1048576, "arm": "csv", "first": 25834530.0, "loops": 1, "wall": 23829483.0, "cpu": 23833911.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 24070125.0, "loops": 1, "wall": 23783751.0, "cpu": 27691671.0, "steal": 0.0118}
+{"block": 3, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, no Python objects", "first": 11624707.0, "loops": 3, "wall": 8871498.666666666, "cpu": 12248485.666666666, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure", "first": 31845019.0, "loops": 1, "wall": 28240489.0, "cpu": 28247283.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 15030995.0, "loops": 2, "wall": 14027135.5, "cpu": 14030880.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, conversion only", "first": 12114255.0, "loops": 2, "wall": 10276278.0, "cpu": 10279395.5, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure", "first": 29326485.0, "loops": 1, "wall": 21548954.0, "cpu": 21555982.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 12574786.0, "loops": 3, "wall": 8941064.666666666, "cpu": 8935541.333333334, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "csv", "first": 17707693.0, "loops": 1, "wall": 17788349.0, "cpu": 17773175.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust", "first": 11904995.0, "loops": 3, "wall": 8654898.333333334, "cpu": 8657558.333333334, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "Writer", "first": 16960865.0, "loops": 2, "wall": 16318568.5, "cpu": 16137883.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "Writer", "first": 25958140.0, "loops": 1, "wall": 26472557.0, "cpu": 26255689.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 36459291.0, "loops": 1, "wall": 34689429.0, "cpu": 34698536.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust", "first": 15613304.0, "loops": 2, "wall": 13442113.0, "cpu": 13445729.5, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "csv", "first": 17727609.0, "loops": 1, "wall": 17580601.0, "cpu": 17586471.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure", "first": 20234063.0, "loops": 1, "wall": 19744645.0, "cpu": 19661004.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 16061822.0, "loops": 2, "wall": 13573425.5, "cpu": 13576784.0, "steal": 0.0082}
+{"block": 3, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, conversion only", "first": 11340756.0, "loops": 2, "wall": 14042557.5, "cpu": 14047046.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 15888600.0, "loops": 2, "wall": 13857821.0, "cpu": 13861112.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 15532924.0, "loops": 2, "wall": 15292547.0, "cpu": 15290381.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, conversion only", "first": 5301422.0, "loops": 5, "wall": 4818434.2, "cpu": 4819948.8, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 9018050.0, "loops": 3, "wall": 7378665.0, "cpu": 7381009.333333333, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "Writer", "first": 16710675.0, "loops": 2, "wall": 15949028.0, "cpu": 15945301.5, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 13674253.0, "loops": 2, "wall": 11474364.5, "cpu": 11478324.0, "steal": 0.0}
+{"block": 3, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 15144383.0, "loops": 2, "wall": 14079211.5, "cpu": 14082400.5, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "Reader", "first": 93620481.0, "loops": 1, "wall": 89219482.0, "cpu": 89215013.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 12494483.0, "loops": 3, "wall": 8257239.333333333, "cpu": 13998715.333333334, "steal": 0.0112}
+{"block": 3, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 16652235.0, "loops": 2, "wall": 14429230.0, "cpu": 14432106.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 11074040.0, "loops": 2, "wall": 8038395.5, "cpu": 14035045.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 91594431.0, "loops": 1, "wall": 86628446.0, "cpu": 86490761.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, borrowing", "first": 12419972.0, "loops": 3, "wall": 8690379.0, "cpu": 14583349.333333334, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, no Python objects", "first": 5704337.0, "loops": 6, "wall": 4492244.333333333, "cpu": 9751270.833333334, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 85535668.0, "loops": 1, "wall": 84529255.0, "cpu": 84427733.0, "steal": 0.0}
+{"block": 3, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, 1 thread", "first": 13316185.0, "loops": 2, "wall": 9969023.5, "cpu": 9896918.0, "steal": 0.013}
+{"block": 4, "operation": "loads", "input": "plain", "size": 1048576, "arm": "csv", "first": 41441977.0, "loops": 1, "wall": 37090701.0, "cpu": 37099088.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 53754594.0, "loops": 1, "wall": 26635510.0, "cpu": 26643071.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, no Python objects", "first": 16836521.0, "loops": 3, "wall": 10648026.0, "cpu": 14334649.666666666, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust", "first": 31004127.0, "loops": 1, "wall": 22913736.0, "cpu": 26635959.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 36840450.0, "loops": 1, "wall": 25466623.0, "cpu": 29426971.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, 1 thread", "first": 26831608.0, "loops": 1, "wall": 22419958.0, "cpu": 22426231.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, borrowing", "first": 24885263.0, "loops": 1, "wall": 20349147.0, "cpu": 24906606.0, "steal": 0.0125}
+{"block": 4, "operation": "loads", "input": "plain", "size": 1048576, "arm": "Reader", "first": 49257078.0, "loops": 1, "wall": 48378755.0, "cpu": 48385621.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure", "first": 54626747.0, "loops": 1, "wall": 37166811.0, "cpu": 37126588.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 15809296.0, "loops": 2, "wall": 15180694.0, "cpu": 15104702.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, borrowing", "first": 10118565.0, "loops": 2, "wall": 10927646.0, "cpu": 16157830.5, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 10579156.0, "loops": 2, "wall": 8167507.0, "cpu": 14881789.5, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, 1 thread", "first": 13180875.0, "loops": 2, "wall": 10342022.5, "cpu": 10345222.5, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 96111125.0, "loops": 1, "wall": 83888120.0, "cpu": 83876106.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "Reader", "first": 113248639.0, "loops": 1, "wall": 94467917.0, "cpu": 94377487.0, "steal": 0.0032}
+{"block": 4, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 86991570.0, "loops": 1, "wall": 84438049.0, "cpu": 84447332.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 9736836.0, "loops": 2, "wall": 8513322.5, "cpu": 14343193.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, no Python objects", "first": 7059171.0, "loops": 6, "wall": 4271657.666666667, "cpu": 9337065.166666666, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 15356009.0, "loops": 2, "wall": 14458108.0, "cpu": 14236411.0, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 11864357.0, "loops": 3, "wall": 8549616.0, "cpu": 8547399.333333334, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, conversion only", "first": 8753274.0, "loops": 3, "wall": 7518388.0, "cpu": 7520791.666666667, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "csv", "first": 17966324.0, "loops": 2, "wall": 16644130.5, "cpu": 16514849.5, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure", "first": 14888514.0, "loops": 2, "wall": 13909573.5, "cpu": 13913480.5, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "Writer", "first": 16474344.0, "loops": 2, "wall": 16244133.5, "cpu": 16247421.5, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust", "first": 12237310.0, "loops": 3, "wall": 8782226.333333334, "cpu": 8785290.0, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure", "first": 19397471.0, "loops": 1, "wall": 19581926.0, "cpu": 19586193.0, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 19903600.0, "loops": 1, "wall": 20289938.0, "cpu": 20295815.0, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "Writer", "first": 22538799.0, "loops": 1, "wall": 22124133.0, "cpu": 22129262.0, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, conversion only", "first": 11213552.0, "loops": 2, "wall": 10246540.0, "cpu": 10249389.0, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust", "first": 16517871.0, "loops": 2, "wall": 13340065.0, "cpu": 13343206.0, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 15538601.0, "loops": 2, "wall": 13587564.0, "cpu": 13591371.0, "steal": 0.0087}
+{"block": 4, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "csv", "first": 18003973.0, "loops": 1, "wall": 17807306.0, "cpu": 17812690.0, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 30524886.0, "loops": 1, "wall": 29107874.0, "cpu": 29058906.0, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 12613083.0, "loops": 3, "wall": 9197430.333333334, "cpu": 9200827.333333334, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 9176521.0, "loops": 3, "wall": 7135067.666666667, "cpu": 7137327.333333333, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 15398222.0, "loops": 2, "wall": 14577459.0, "cpu": 14580767.0, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 13962383.0, "loops": 2, "wall": 13557165.5, "cpu": 13560189.0, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "Writer", "first": 15622872.0, "loops": 2, "wall": 20163929.0, "cpu": 20177486.5, "steal": 0.0}
+{"block": 4, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, conversion only", "first": 4168529.0, "loops": 7, "wall": 3390917.1428571427, "cpu": 3391728.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 32888777.0, "loops": 1, "wall": 30929164.0, "cpu": 30835990.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, 1 thread", "first": 18708212.0, "loops": 2, "wall": 14926455.0, "cpu": 14930135.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust", "first": 20156441.0, "loops": 2, "wall": 14412158.0, "cpu": 17140443.5, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 17726904.0, "loops": 2, "wall": 13229293.5, "cpu": 15717781.5, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure", "first": 33616065.0, "loops": 1, "wall": 31251767.0, "cpu": 31258422.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, borrowing", "first": 14732012.0, "loops": 2, "wall": 12228238.5, "cpu": 14641012.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "Reader", "first": 48070831.0, "loops": 1, "wall": 47030920.0, "cpu": 46995813.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "csv", "first": 21889779.0, "loops": 1, "wall": 19664384.0, "cpu": 19668890.0, "steal": 0.0}
+{"block": 4, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, no Python objects", "first": 8038496.0, "loops": 3, "wall": 7560499.0, "cpu": 10228800.333333334, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust", "first": 16208037.0, "loops": 2, "wall": 13035857.0, "cpu": 13028825.5, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 19790425.0, "loops": 1, "wall": 19632356.0, "cpu": 19636783.0, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure", "first": 19372166.0, "loops": 1, "wall": 19441648.0, "cpu": 19446318.0, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, conversion only", "first": 10723840.0, "loops": 2, "wall": 9969938.0, "cpu": 9975107.5, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "csv", "first": 26823164.0, "loops": 1, "wall": 17218897.0, "cpu": 17224131.0, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 15623812.0, "loops": 2, "wall": 13586830.0, "cpu": 13590863.0, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "Writer", "first": 22951601.0, "loops": 1, "wall": 22398443.0, "cpu": 22405208.0, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 15091884.0, "loops": 2, "wall": 14243794.0, "cpu": 14225948.5, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 15328597.0, "loops": 2, "wall": 14099029.0, "cpu": 14102554.5, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 9377138.0, "loops": 3, "wall": 7342577.333333333, "cpu": 7345134.333333333, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 12014296.0, "loops": 3, "wall": 7244864.0, "cpu": 7247177.666666667, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, conversion only", "first": 4028395.0, "loops": 7, "wall": 3424454.5714285714, "cpu": 3420003.4285714286, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "Writer", "first": 16302362.0, "loops": 2, "wall": 15174580.5, "cpu": 15178352.5, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 13811284.0, "loops": 2, "wall": 13429173.5, "cpu": 13432372.5, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, no Python objects", "first": 11826673.0, "loops": 3, "wall": 8706565.0, "cpu": 11975237.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 23854842.0, "loops": 1, "wall": 18959622.0, "cpu": 22412676.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, borrowing", "first": 18082693.0, "loops": 2, "wall": 15181453.5, "cpu": 18882913.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, 1 thread", "first": 26886066.0, "loops": 1, "wall": 23670123.0, "cpu": 23677531.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 30565975.0, "loops": 1, "wall": 26552761.0, "cpu": 26557768.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "plain", "size": 1048576, "arm": "csv", "first": 25542265.0, "loops": 1, "wall": 23004732.0, "cpu": 23011718.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure", "first": 30650512.0, "loops": 1, "wall": 27342948.0, "cpu": 27349279.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "plain", "size": 1048576, "arm": "Reader", "first": 47878975.0, "loops": 1, "wall": 45178625.0, "cpu": 45185849.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust", "first": 25833138.0, "loops": 1, "wall": 19455901.0, "cpu": 22990929.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, borrowing", "first": 9281620.0, "loops": 3, "wall": 7360957.666666667, "cpu": 12359626.333333334, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, no Python objects", "first": 5049457.0, "loops": 6, "wall": 4096409.0, "cpu": 8774068.333333334, "steal": 0.0125}
+{"block": 5, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 82586645.0, "loops": 1, "wall": 81390606.0, "cpu": 81389849.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 10159727.0, "loops": 4, "wall": 6804420.0, "cpu": 11446611.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 8555806.0, "loops": 3, "wall": 7696614.666666667, "cpu": 11865215.666666666, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, 1 thread", "first": 12511888.0, "loops": 3, "wall": 9578272.0, "cpu": 9573446.333333334, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "Reader", "first": 91752138.0, "loops": 1, "wall": 90734867.0, "cpu": 90735533.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 85579298.0, "loops": 1, "wall": 83275911.0, "cpu": 83251915.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 15623453.0, "loops": 2, "wall": 14081906.5, "cpu": 14080194.5, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, conversion only", "first": 8597536.0, "loops": 3, "wall": 7273664.333333333, "cpu": 7275153.0, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "Writer", "first": 16802448.0, "loops": 2, "wall": 16222409.0, "cpu": 16225763.0, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust", "first": 11948681.0, "loops": 3, "wall": 8439743.666666666, "cpu": 8441570.333333334, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure", "first": 13787697.0, "loops": 2, "wall": 13587167.0, "cpu": 13590516.0, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 14293656.0, "loops": 2, "wall": 13722787.5, "cpu": 13725264.5, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 11350769.0, "loops": 3, "wall": 8444974.666666666, "cpu": 8447469.0, "steal": 0.0}
+{"block": 5, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "csv", "first": 16695180.0, "loops": 2, "wall": 16373913.5, "cpu": 16376918.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 33345356.0, "loops": 1, "wall": 30927259.0, "cpu": 30905402.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 16288934.0, "loops": 1, "wall": 13610474.0, "cpu": 16239115.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "Reader", "first": 49262963.0, "loops": 1, "wall": 45742570.0, "cpu": 45749549.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "csv", "first": 21375797.0, "loops": 1, "wall": 19645283.0, "cpu": 19649960.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust", "first": 16715724.0, "loops": 2, "wall": 13120436.0, "cpu": 15760392.0, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, 1 thread", "first": 17598703.0, "loops": 2, "wall": 14350406.0, "cpu": 14343339.5, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, borrowing", "first": 13216414.0, "loops": 2, "wall": 9908405.5, "cpu": 12495534.5, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, no Python objects", "first": 7503892.0, "loops": 4, "wall": 6590890.75, "cpu": 9098416.75, "steal": 0.0}
+{"block": 5, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure", "first": 33004741.0, "loops": 1, "wall": 30444590.0, "cpu": 30450787.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 8930501.0, "loops": 3, "wall": 7112353.333333333, "cpu": 7114293.666666667, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 20004333.0, "loops": 2, "wall": 13721828.0, "cpu": 13723970.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 13703006.0, "loops": 2, "wall": 13546603.5, "cpu": 13549418.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 8871466.0, "loops": 4, "wall": 7086205.25, "cpu": 7087517.75, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 15120885.0, "loops": 2, "wall": 13861256.0, "cpu": 13863909.5, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "Writer", "first": 15838931.0, "loops": 2, "wall": 15267083.5, "cpu": 15268888.5, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, conversion only", "first": 3892163.0, "loops": 7, "wall": 3300067.1428571427, "cpu": 3300732.5714285714, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, borrowing", "first": 18371153.0, "loops": 2, "wall": 15122077.0, "cpu": 18646859.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust", "first": 22394345.0, "loops": 1, "wall": 18249836.0, "cpu": 21716831.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "plain", "size": 1048576, "arm": "csv", "first": 25063655.0, "loops": 1, "wall": 22644262.0, "cpu": 22622603.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 23127508.0, "loops": 1, "wall": 18550769.0, "cpu": 22107481.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure", "first": 28937400.0, "loops": 1, "wall": 26080193.0, "cpu": 26084025.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, 1 thread", "first": 26373093.0, "loops": 1, "wall": 21814361.0, "cpu": 21820094.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, no Python objects", "first": 10977848.0, "loops": 3, "wall": 8482260.333333334, "cpu": 11684963.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "plain", "size": 1048576, "arm": "Reader", "first": 47420750.0, "loops": 1, "wall": 44154977.0, "cpu": 44161234.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 30039419.0, "loops": 1, "wall": 27054891.0, "cpu": 27059552.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, no Python objects", "first": 5101388.0, "loops": 7, "wall": 3563002.5714285714, "cpu": 8311870.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, 1 thread", "first": 12299754.0, "loops": 3, "wall": 9585001.666666666, "cpu": 9586920.333333334, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 85634866.0, "loops": 1, "wall": 81870227.0, "cpu": 81793348.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 8985340.0, "loops": 4, "wall": 6657917.0, "cpu": 11492765.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "Reader", "first": 90870184.0, "loops": 1, "wall": 88284681.0, "cpu": 88293218.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, borrowing", "first": 8370391.0, "loops": 4, "wall": 6754986.5, "cpu": 11625899.25, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 15539001.0, "loops": 2, "wall": 13857886.5, "cpu": 13860742.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 9193988.0, "loops": 3, "wall": 6852308.666666667, "cpu": 11880154.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 83306677.0, "loops": 1, "wall": 81829137.0, "cpu": 81829209.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "csv", "first": 16597741.0, "loops": 2, "wall": 16049280.0, "cpu": 16052737.5, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 15009442.0, "loops": 2, "wall": 13672809.0, "cpu": 13675791.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 12026146.0, "loops": 3, "wall": 8506993.0, "cpu": 8508958.333333334, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, conversion only", "first": 8385222.0, "loops": 3, "wall": 7567465.0, "cpu": 7569247.666666667, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "Writer", "first": 16328306.0, "loops": 2, "wall": 16336510.5, "cpu": 16339358.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure", "first": 14291627.0, "loops": 2, "wall": 14312489.5, "cpu": 14316740.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust", "first": 11845839.0, "loops": 3, "wall": 8466959.0, "cpu": 8469085.666666666, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 15628900.0, "loops": 2, "wall": 13116120.5, "cpu": 13119397.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 19967002.0, "loops": 1, "wall": 19956119.0, "cpu": 19911458.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "csv", "first": 17134559.0, "loops": 1, "wall": 16942946.0, "cpu": 16937234.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure", "first": 20320918.0, "loops": 1, "wall": 20072988.0, "cpu": 20100096.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "Writer", "first": 22600505.0, "loops": 1, "wall": 22201640.0, "cpu": 22206864.0, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust", "first": 15258729.0, "loops": 2, "wall": 13348648.0, "cpu": 13352496.5, "steal": 0.0}
+{"block": 6, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, conversion only", "first": 14930396.0, "loops": 2, "wall": 9562804.0, "cpu": 9564628.5, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure", "first": 32142705.0, "loops": 1, "wall": 31484655.0, "cpu": 31490739.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "csv", "first": 21076515.0, "loops": 1, "wall": 19342927.0, "cpu": 19348009.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, 1 thread", "first": 17407166.0, "loops": 2, "wall": 14320613.0, "cpu": 14323878.5, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, borrowing", "first": 13261651.0, "loops": 2, "wall": 10002272.5, "cpu": 12570293.5, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 32663167.0, "loops": 1, "wall": 30547750.0, "cpu": 30554771.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 16693809.0, "loops": 2, "wall": 13223432.5, "cpu": 15813457.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust", "first": 17119655.0, "loops": 2, "wall": 13978577.5, "cpu": 16414560.0, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, no Python objects", "first": 8238145.0, "loops": 3, "wall": 6735372.666666667, "cpu": 9349204.333333334, "steal": 0.0}
+{"block": 6, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "Reader", "first": 47726152.0, "loops": 1, "wall": 45375737.0, "cpu": 45381393.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 15397807.0, "loops": 2, "wall": 13729581.0, "cpu": 16252575.5, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 32808266.0, "loops": 1, "wall": 30500860.0, "cpu": 30506448.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, 1 thread", "first": 17729461.0, "loops": 2, "wall": 14751137.0, "cpu": 14754840.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, no Python objects", "first": 8298438.0, "loops": 4, "wall": 6754005.0, "cpu": 9276526.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust", "first": 17193114.0, "loops": 2, "wall": 13798722.0, "cpu": 16309915.5, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure", "first": 32349096.0, "loops": 1, "wall": 30538207.0, "cpu": 30544887.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "Reader", "first": 78148883.0, "loops": 1, "wall": 45909437.0, "cpu": 45900036.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "csv", "first": 20980038.0, "loops": 1, "wall": 19706420.0, "cpu": 19700850.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, borrowing", "first": 13668194.0, "loops": 2, "wall": 11380350.0, "cpu": 13734710.5, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 85821840.0, "loops": 1, "wall": 84046262.0, "cpu": 84034130.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 83658178.0, "loops": 1, "wall": 81924686.0, "cpu": 81933072.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, no Python objects", "first": 5253789.0, "loops": 7, "wall": 4097069.285714286, "cpu": 8588145.857142856, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, 1 thread", "first": 12496454.0, "loops": 3, "wall": 9539756.666666666, "cpu": 9541987.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, borrowing", "first": 8773426.0, "loops": 3, "wall": 7017960.0, "cpu": 11891435.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "Reader", "first": 91543093.0, "loops": 1, "wall": 86956354.0, "cpu": 86953243.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 9513543.0, "loops": 3, "wall": 7066148.0, "cpu": 11789446.333333334, "steal": 0.013}
+{"block": 7, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 15201948.0, "loops": 2, "wall": 13904286.5, "cpu": 13907547.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 8855709.0, "loops": 4, "wall": 6793803.75, "cpu": 11689444.75, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "csv", "first": 16687932.0, "loops": 2, "wall": 16810921.0, "cpu": 16810234.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, conversion only", "first": 8553320.0, "loops": 3, "wall": 7770227.333333333, "cpu": 7772100.333333333, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "Writer", "first": 17636308.0, "loops": 1, "wall": 18167142.0, "cpu": 18173000.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 28101306.0, "loops": 1, "wall": 27643720.0, "cpu": 27638151.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 11951769.0, "loops": 3, "wall": 9218092.666666666, "cpu": 8749144.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure", "first": 14786689.0, "loops": 2, "wall": 14454143.0, "cpu": 14457745.5, "steal": 0.0088}
+{"block": 7, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust", "first": 14978579.0, "loops": 3, "wall": 8684761.0, "cpu": 8687429.333333334, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "Writer", "first": 38282534.0, "loops": 1, "wall": 38948841.0, "cpu": 38886830.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 15348129.0, "loops": 2, "wall": 13831260.5, "cpu": 13835590.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "csv", "first": 18099296.0, "loops": 1, "wall": 17850587.0, "cpu": 17855278.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust", "first": 15308990.0, "loops": 2, "wall": 13244721.0, "cpu": 13247921.5, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure", "first": 19657275.0, "loops": 1, "wall": 19875387.0, "cpu": 19879593.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, conversion only", "first": 11122725.0, "loops": 3, "wall": 9602681.333333334, "cpu": 9604962.333333334, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 20098055.0, "loops": 1, "wall": 20035249.0, "cpu": 20039525.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, borrowing", "first": 18034556.0, "loops": 2, "wall": 15203638.0, "cpu": 18716955.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust", "first": 25606453.0, "loops": 1, "wall": 19624095.0, "cpu": 22902079.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 30237361.0, "loops": 1, "wall": 26471975.0, "cpu": 26477163.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, 1 thread", "first": 26867164.0, "loops": 1, "wall": 21955325.0, "cpu": 21959487.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "plain", "size": 1048576, "arm": "csv", "first": 24859786.0, "loops": 1, "wall": 22827712.0, "cpu": 22762941.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "plain", "size": 1048576, "arm": "Reader", "first": 46984953.0, "loops": 1, "wall": 43909000.0, "cpu": 43911804.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure", "first": 29700430.0, "loops": 1, "wall": 26426042.0, "cpu": 26430637.0, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, no Python objects", "first": 10708505.0, "loops": 3, "wall": 8711331.666666666, "cpu": 12041362.666666666, "steal": 0.0}
+{"block": 7, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 21590033.0, "loops": 1, "wall": 21424962.0, "cpu": 24811576.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "Writer", "first": 15482018.0, "loops": 2, "wall": 14841045.5, "cpu": 14843933.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 15818596.0, "loops": 2, "wall": 14811932.0, "cpu": 14814815.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, conversion only", "first": 4012469.0, "loops": 7, "wall": 3503670.4285714286, "cpu": 3503331.714285714, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 8888759.0, "loops": 3, "wall": 7009136.666666667, "cpu": 7011066.0, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 15056705.0, "loops": 2, "wall": 13952400.5, "cpu": 13952640.5, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 8902429.0, "loops": 3, "wall": 7203190.333333333, "cpu": 7205297.666666667, "steal": 0.0}
+{"block": 7, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 13666517.0, "loops": 2, "wall": 13113344.5, "cpu": 13116093.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 13623282.0, "loops": 2, "wall": 13229808.0, "cpu": 13232377.5, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 14713565.0, "loops": 2, "wall": 13756716.5, "cpu": 13759648.5, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 8797797.0, "loops": 4, "wall": 7137666.5, "cpu": 7139383.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 8747563.0, "loops": 3, "wall": 7094243.666666667, "cpu": 7095808.666666667, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "rust, conversion only", "first": 3825594.0, "loops": 7, "wall": 3417091.0, "cpu": 3421477.4285714286, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "Writer", "first": 17864578.0, "loops": 1, "wall": 16023705.0, "cpu": 16027744.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 15169187.0, "loops": 2, "wall": 14029184.5, "cpu": 14025750.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust", "first": 24233501.0, "loops": 1, "wall": 20727013.0, "cpu": 24305513.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, 1 thread", "first": 26535067.0, "loops": 1, "wall": 22058342.0, "cpu": 21999038.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 22639087.0, "loops": 1, "wall": 18941404.0, "cpu": 22553216.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure", "first": 30368416.0, "loops": 1, "wall": 27234554.0, "cpu": 27241068.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, no Python objects", "first": 10153541.0, "loops": 3, "wall": 8658218.333333334, "cpu": 11985035.333333334, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "plain", "size": 1048576, "arm": "rust, borrowing", "first": 17846983.0, "loops": 2, "wall": 15740299.5, "cpu": 19328761.5, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "plain", "size": 1048576, "arm": "Reader", "first": 47285219.0, "loops": 1, "wall": 45982537.0, "cpu": 45979755.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "plain", "size": 1048576, "arm": "csv", "first": 25346377.0, "loops": 1, "wall": 23405502.0, "cpu": 23277946.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 30606308.0, "loops": 1, "wall": 26912972.0, "cpu": 26909705.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, borrowing", "first": 9565921.0, "loops": 4, "wall": 7568317.75, "cpu": 12459890.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure", "first": 85177410.0, "loops": 1, "wall": 82856404.0, "cpu": 82865235.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "csv", "first": 16594848.0, "loops": 2, "wall": 14307935.5, "cpu": 14311327.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, 1 thread", "first": 11838504.0, "loops": 3, "wall": 9407155.0, "cpu": 9408712.333333334, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust", "first": 8950853.0, "loops": 4, "wall": 6523965.25, "cpu": 11381226.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "Reader", "first": 89185407.0, "loops": 1, "wall": 87502456.0, "cpu": 87509396.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, rebuilt", "first": 9881464.0, "loops": 3, "wall": 6882644.666666667, "cpu": 11755277.666666666, "steal": 0.0141}
+{"block": 8, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "rust, no Python objects", "first": 5799531.0, "loops": 7, "wall": 3939074.714285714, "cpu": 8881723.57142857, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "backslashes", "size": 1048576, "arm": "pure, again", "first": 84866377.0, "loops": 1, "wall": 83868466.0, "cpu": 83869235.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, conversion only", "first": 9593998.0, "loops": 3, "wall": 7520302.333333333, "cpu": 7521831.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "Writer", "first": 17068779.0, "loops": 1, "wall": 16631515.0, "cpu": 16636077.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "csv", "first": 16549555.0, "loops": 2, "wall": 16948444.0, "cpu": 16951633.5, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 15211549.0, "loops": 2, "wall": 13911164.0, "cpu": 13914583.5, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust", "first": 11998511.0, "loops": 3, "wall": 8964933.333333334, "cpu": 8967357.666666666, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "pure", "first": 15281652.0, "loops": 2, "wall": 14407273.5, "cpu": 14411014.5, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 13065380.0, "loops": 3, "wall": 8611298.0, "cpu": 8614355.666666666, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "Reader", "first": 49910297.0, "loops": 1, "wall": 45273461.0, "cpu": 45279886.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure, again", "first": 33765393.0, "loops": 1, "wall": 31030014.0, "cpu": 30866794.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "csv", "first": 21891735.0, "loops": 1, "wall": 19957629.0, "cpu": 19964127.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, rebuilt", "first": 17618162.0, "loops": 2, "wall": 15711813.0, "cpu": 18359157.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, borrowing", "first": 19340312.0, "loops": 2, "wall": 14598483.0, "cpu": 17294379.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "pure", "first": 71873158.0, "loops": 1, "wall": 60929081.0, "cpu": 60939284.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust", "first": 17227003.0, "loops": 2, "wall": 14731141.0, "cpu": 17214701.5, "steal": 0.0109}
+{"block": 8, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, 1 thread", "first": 18926014.0, "loops": 2, "wall": 15257349.0, "cpu": 15261778.0, "steal": 0.0}
+{"block": 8, "operation": "loads", "input": "realistic", "size": 1048576, "arm": "rust, no Python objects", "first": 10971944.0, "loops": 3, "wall": 7563652.666666667, "cpu": 10319533.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, rebuilt", "first": 16033328.0, "loops": 2, "wall": 13858831.0, "cpu": 13862451.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust", "first": 16124999.0, "loops": 2, "wall": 13620104.5, "cpu": 13553589.5, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "rust, conversion only", "first": 10930352.0, "loops": 3, "wall": 9767946.0, "cpu": 9770389.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure", "first": 20483553.0, "loops": 1, "wall": 24907592.0, "cpu": 24908467.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "pure, again", "first": 19252040.0, "loops": 1, "wall": 19665131.0, "cpu": 19671170.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "Writer", "first": 23398577.0, "loops": 1, "wall": 23110403.0, "cpu": 23118407.0, "steal": 0.0}
+{"block": 8, "operation": "dumps", "input": "plain", "size": 1048576, "arm": "csv", "first": 17114886.0, "loops": 1, "wall": 17749277.0, "cpu": 17754859.0, "steal": 0.0}
