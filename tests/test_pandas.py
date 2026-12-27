@@ -141,6 +141,26 @@ class TestReadNsvDtype(unittest.TestCase):
         self.assertTrue(pd.api.types.is_float_dtype(df[0]))
         self.assertFalse(pd.api.types.is_numeric_dtype(df[1]))
 
+    def test_dtype_same_as_read_csv(self):
+        for dtype, cells in [
+            (bool, ['True', 'false']), (bool, ['1', '0']), ('boolean', ['TRUE', 'NA']),
+            (int, ['1', '2.0']), ('int8', ['1', '2']), ('uint8', ['1', '2']), ('Int64', ['9007199254740993', '']),
+            (float, ['1.5', 'NA']), ('Float64', ['1.5', '']),
+            (str, ['007', 'NA']), ('string', ['007', '']), (object, ['007', 'NA']), ('category', ['a', 'NA']),
+        ]:
+            with self.subTest(dtype=dtype, cells=cells):
+                nsv_df = pd.read_nsv(StringIO(nsv.dumps([[cell, '1'] for cell in cells])), dtype={0: dtype})
+                csv_df = pd.read_csv(StringIO('\n'.join(cell + ',1' for cell in cells)), header=None, dtype={0: dtype})
+                pd.testing.assert_frame_equal(nsv_df, csv_df)
+
+    def test_dtype_mismatch_raises(self):
+        for dtype, cell in [
+            (bool, 'NA'), (bool, 'yes'), (bool, '2'), (int, 'NA'), (int, '1.5'), ('int8', '300'), ('Int64', 'x'),
+        ]:
+            with self.subTest(dtype=dtype, cell=cell):
+                with self.assertRaises((TypeError, ValueError)):
+                    pd.read_nsv(StringIO(nsv.dumps([['1'], [cell]])), dtype=dtype)
+
     def test_dtype_nullable_integer(self):
         # pandas < 1.4 cannot cast strings to Int64
         df = pd.read_nsv(StringIO(nsv.dumps([['9007199254740993'], ['2']])), dtype='Int64')
