@@ -194,6 +194,17 @@ class TestToNsv(unittest.TestCase):
                 self.assertEqual(f.read(), b'a\rb\nc\n\nd\ne\r\\nf\n\n')
             pd.testing.assert_frame_equal(df, pd.read_nsv(path))
 
+    def test_file_encoding(self):
+        df = pd.DataFrame([['é']])
+        with tempfile.TemporaryDirectory() as d:
+            path = pathlib.Path(d, 'encoded.nsv')
+            for encoding, expected in [('utf-8', b'\xc3\xa9\n\n'), ('latin-1', b'\xe9\n\n')]:
+                df.to_nsv(path, encoding=encoding)
+                self.assertEqual(path.read_bytes(), expected)
+                pd.testing.assert_frame_equal(df, pd.read_nsv(path, encoding=encoding))
+            self.assertRaises(UnicodeEncodeError, df.to_nsv, path, encoding='ascii')
+            self.assertEqual(path.read_bytes(), expected)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -32,9 +32,9 @@ def patch_pandas():
 
         return col_na
 
-    def read_nsv(filepath_or_buffer, dtype=None, **kwargs):
+    def read_nsv(filepath_or_buffer, dtype=None, encoding='utf-8', **kwargs):
         if isinstance(filepath_or_buffer, (str, PathLike)):
-            with open(filepath_or_buffer, 'r', encoding='utf-8', newline='') as f:  # CR is data
+            with open(filepath_or_buffer, 'r', encoding=encoding, newline='') as f:  # CR is data
                 data = load(f)
         else:
             data = load(filepath_or_buffer)
@@ -46,7 +46,7 @@ def patch_pandas():
                 df[col] = _infer_column(df[col])
         return df
 
-    def to_nsv(self, path_or_buf=None, **kwargs):
+    def to_nsv(self, path_or_buf=None, encoding='utf-8', **kwargs):
         # Not self.values, that would cast all columns to a common dtype
         cols = [self.iloc[:, i].array for i in range(self.shape[1])]
         data = [['' if pd.isna(v) else str(v) for v in row] for row in zip(*cols)] if cols else [[]] * len(self)
@@ -54,7 +54,7 @@ def patch_pandas():
         if path_or_buf is None:
             return dumps(data)
         elif isinstance(path_or_buf, (str, PathLike)):
-            encoded = dumps(data).encode('utf-8')  # if this fails, the file is left as it was
+            encoded = dumps(data).encode(encoding)
             with open(path_or_buf, 'wb') as f:
                 f.write(encoded)
         else:
