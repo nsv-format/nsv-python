@@ -1,3 +1,4 @@
+import multiprocessing
 import unittest
 import os
 import nsv
@@ -15,6 +16,14 @@ class TestEdgeCases(unittest.TestCase):
             [long_string, "normal"]
         ]
         self.assertEqual(data, dump_then_load(data))
+
+    @unittest.skipUnless(hasattr(os, 'fork'), 'needs fork')
+    def test_loads_after_fork(self):
+        """Threads do not survive a fork, so loads must not wait for any started before it."""
+        s = 'a\nb\n\n' * 100_000
+        nsv.loads(s)
+        with multiprocessing.get_context('fork').Pool(1) as pool:
+            self.assertEqual(len(pool.apply_async(nsv.loads, [s]).get(timeout=30)), 100_000)
 
     def test_special_characters(self):
         """Test handling of special characters in field values."""
