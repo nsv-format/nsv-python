@@ -7,6 +7,6 @@ cd "$(dirname "$0")/.."
 "$python" -m pip install setuptools setuptools-rust wheel
 NSV_BUILD_RUST=1 "$python" setup.py bdist_wheel -d benchmarks/dist
 "$python" -m pip install --force-reinstall benchmarks/dist/*.whl
-cd benchmarks/rust
+cd benchmarks/micro/rust
 PYO3_PYTHON=$python cargo build --release --locked
 cp target/release/lib_candidates.so ../_candidates.abi3.so

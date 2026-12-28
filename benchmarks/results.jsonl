@@ -1,0 +1,613 @@
+{"python": "3.13.18", "runs": 9}
+{"run": 0, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-16th", "seconds": 0.0759473269999944, "memory": 69632}
+{"run": 0, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x8", "seconds": 3.5734966249999616, "memory": 135168}
+{"run": 0, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "champernowne", "seconds": 4.582427419000055, "memory": 1521647616}
+{"run": 0, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x8", "seconds": 17.146243171999913, "memory": 3658739712}
+{"run": 0, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-16th", "seconds": 0.04802844999994704, "memory": 135168}
+{"run": 0, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x4", "seconds": 4.960806595000008, "memory": 69632}
+{"run": 0, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x4", "seconds": 7.655075726000064, "memory": 1828978688}
+{"run": 0, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "dictionary", "seconds": 0.2221107509999456, "memory": 75104256}
+{"run": 0, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "flights", "seconds": 0.556102041000031, "memory": 28672}
+{"run": 0, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-4th", "seconds": 0.2597783820000359, "memory": 229994496}
+{"run": 0, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x8", "seconds": 8.615982171000041, "memory": 7095574528}
+{"run": 0, "operation": "read", "name": "json.load(f)", "file": "flights", "seconds": 0.6633262809999678, "memory": 423829504}
+{"run": 0, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-16th", "seconds": 0.057791693000012856, "memory": 22802432}
+{"run": 0, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "source_code", "seconds": 0.17007210999997824, "memory": 116416512}
+{"run": 0, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "dictionary", "seconds": 0.1089878589999671, "memory": 135168}
+{"run": 0, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-16th", "seconds": 0.11677563199998531, "memory": 29356032}
+{"run": 0, "operation": "read", "name": "nsv.load(f), Rust", "file": "dictionary", "seconds": 0.24964623500000016, "memory": 172892160}
+{"run": 0, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "dictionary", "seconds": 0.31918861499991635, "memory": 135168}
+{"run": 0, "operation": "read", "name": "json.load(f)", "file": "source_code", "seconds": 0.2406515479999598, "memory": 119132160}
+{"run": 0, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "champernowne", "seconds": 2.8882294669999737, "memory": 135168}
+{"run": 0, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "champernowne", "seconds": 4.361563433000015, "memory": 887582720}
+{"run": 0, "operation": "read", "name": "nsv.load(f), pure Python", "file": "source_code", "seconds": 1.3153414939999948, "memory": 138633216}
+{"run": 0, "operation": "read", "name": "list(csv.reader(f))", "file": "flights", "seconds": 0.9682028219999665, "memory": 372178944}
+{"run": 0, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights", "seconds": 1.5048985399999992, "memory": 465506304}
+{"run": 0, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "source_code", "seconds": 0.19777636200001325, "memory": 3407872}
+{"run": 0, "operation": "write", "name": "nsv.dump(rows, f)", "file": "champernowne", "seconds": 5.374312201999942, "memory": 143360}
+{"run": 0, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights", "seconds": 1.0703577320000477, "memory": 915865600}
+{"run": 0, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "source_code", "seconds": 0.18970561899993754, "memory": 128679936}
+{"run": 0, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x8", "seconds": 11.324010441000041, "memory": 69632}
+{"run": 0, "operation": "read", "name": "json.load(f)", "file": "flights-x8", "seconds": 5.0148517479999555, "memory": 3383779328}
+{"run": 0, "operation": "read", "name": "list(csv.reader(f))", "file": "source_code", "seconds": 0.203850191000015, "memory": 26476544}
+{"run": 0, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x8", "seconds": 10.225143642000035, "memory": 2975903744}
+{"run": 0, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "dictionary", "seconds": 0.16301499100006822, "memory": 17993728}
+{"run": 0, "operation": "read", "name": "list(csv.reader(f))", "file": "champernowne", "seconds": 8.87197767500004, "memory": 1550815232}
+{"run": 0, "operation": "read", "name": "json.load(f)", "file": "flights-16th", "seconds": 0.05165438300002734, "memory": 25726976}
+{"run": 0, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "dictionary", "seconds": 0.10093808900001022, "memory": 45056}
+{"run": 0, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x4", "seconds": 1.9127163139999084, "memory": 131072}
+{"run": 0, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-4th", "seconds": 0.11027587000000949, "memory": 135168}
+{"run": 0, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "dictionary", "seconds": 0.10470195799996418, "memory": 22716416}
+{"run": 0, "operation": "read", "name": "json.load(f)", "file": "champernowne", "seconds": 3.577478418000055, "memory": 1722007552}
+{"run": 0, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights", "seconds": 1.2847338510000554, "memory": 69632}
+{"run": 0, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "champernowne", "seconds": 3.112348517999976, "memory": 342720512}
+{"run": 0, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "source_code", "seconds": 0.357493467999916, "memory": 4149248}
+{"run": 0, "operation": "read", "name": "json.load(f)", "file": "dictionary", "seconds": 0.2269197580000082, "memory": 86638592}
+{"run": 0, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x4", "seconds": 4.824911886999985, "memory": 1488105472}
+{"run": 0, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-4th", "seconds": 0.5781805909999775, "memory": 69632}
+{"run": 0, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "source_code", "seconds": 1.0547337269999844, "memory": 8114176}
+{"run": 0, "operation": "read", "name": "json.load(f)", "file": "flights-x4", "seconds": 2.5291145360000655, "memory": 1692274688}
+{"run": 0, "operation": "read", "name": "nsv.load(f), pure Python", "file": "dictionary", "seconds": 0.39581337699996766, "memory": 95051776}
+{"run": 0, "operation": "write", "name": "nsv.dump(rows, f)", "file": "flights", "seconds": 1.1731820539999944, "memory": 28672}
+{"run": 0, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "flights", "seconds": 0.4018007790000411, "memory": 101748736}
+{"run": 0, "operation": "read", "name": "nsv.load(f), pure Python", "file": "champernowne", "seconds": 16.752986945999965, "memory": 2438172672}
+{"run": 0, "operation": "read", "name": "list(csv.reader(f))", "file": "dictionary", "seconds": 0.18276993899996796, "memory": 71540736}
+{"run": 0, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-4th", "seconds": 0.21483597899998585, "memory": 94052352}
+{"run": 0, "operation": "read", "name": "nsv.load(f), Rust", "file": "source_code", "seconds": 0.21890130999997837, "memory": 156327936}
+{"run": 0, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x4", "seconds": 4.390464905000044, "memory": 3446808576}
+{"run": 0, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "champernowne", "seconds": 9.728811763000067, "memory": 69632}
+{"run": 0, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-4th", "seconds": 0.4208924870000601, "memory": 123633664}
+{"run": 0, "operation": "read", "name": "nsv.load(f), Rust", "file": "champernowne", "seconds": 4.428743697999948, "memory": 3484024832}
+{"run": 0, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "champernowne", "seconds": 2.24671446800005, "memory": 225280}
+{"run": 0, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "flights", "seconds": 0.8862388290000354, "memory": 400285696}
+{"run": 0, "operation": "write", "name": "nsv.dump(rows, f)", "file": "source_code", "seconds": 0.06620039799997812, "memory": 3719168}
+{"run": 0, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-16th", "seconds": 0.09760282700005973, "memory": 56029184}
+{"run": 0, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "source_code", "seconds": 0.2833020680000118, "memory": 118894592}
+{"run": 0, "operation": "read", "name": "json.load(f)", "file": "flights-4th", "seconds": 0.27375965900000665, "memory": 106758144}
+{"run": 0, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights", "seconds": 0.4536423069999955, "memory": 135168}
+{"run": 0, "operation": "write", "name": "nsv.dump(rows, f)", "file": "dictionary", "seconds": 0.19557312399990678, "memory": 45056}
+{"run": 0, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "flights", "seconds": 0.7509341949998998, "memory": 85102592}
+{"run": 1, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "champernowne", "seconds": 2.762793358000067, "memory": 135168}
+{"run": 1, "operation": "read", "name": "nsv.load(f), Rust", "file": "champernowne", "seconds": 4.464348495999957, "memory": 3483975680}
+{"run": 1, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-16th", "seconds": 0.0829371940000101, "memory": 69632}
+{"run": 1, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x4", "seconds": 4.482635750999975, "memory": 1488048128}
+{"run": 1, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "dictionary", "seconds": 0.15715811700010818, "memory": 17993728}
+{"run": 1, "operation": "write", "name": "nsv.dump(rows, f)", "file": "dictionary", "seconds": 0.21052651200011496, "memory": 49152}
+{"run": 1, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x8", "seconds": 21.363550399999895, "memory": 3658739712}
+{"run": 1, "operation": "read", "name": "list(csv.reader(f))", "file": "champernowne", "seconds": 8.874323515000015, "memory": 1550819328}
+{"run": 1, "operation": "write", "name": "nsv.dump(rows, f)", "file": "champernowne", "seconds": 5.95892885499984, "memory": 143360}
+{"run": 1, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x8", "seconds": 5.1411839099998815, "memory": 135168}
+{"run": 1, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x8", "seconds": 9.730293817000074, "memory": 2975907840}
+{"run": 1, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights", "seconds": 1.2280330109999795, "memory": 69632}
+{"run": 1, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "source_code", "seconds": 0.19177139899989015, "memory": 128679936}
+{"run": 1, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x8", "seconds": 9.364151928999945, "memory": 7095590912}
+{"run": 1, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "source_code", "seconds": 1.1995027629998276, "memory": 8126464}
+{"run": 1, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "dictionary", "seconds": 0.09819800599984774, "memory": 135168}
+{"run": 1, "operation": "read", "name": "json.load(f)", "file": "flights-x4", "seconds": 2.411623496000175, "memory": 1692286976}
+{"run": 1, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "champernowne", "seconds": 9.555576988999974, "memory": 69632}
+{"run": 1, "operation": "read", "name": "json.load(f)", "file": "dictionary", "seconds": 0.20369560200015258, "memory": 86638592}
+{"run": 1, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x4", "seconds": 8.49963295700013, "memory": 1829896192}
+{"run": 1, "operation": "write", "name": "nsv.dump(rows, f)", "file": "source_code", "seconds": 0.055258217999835324, "memory": 3719168}
+{"run": 1, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights", "seconds": 1.4596218540000336, "memory": 465506304}
+{"run": 1, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-4th", "seconds": 0.2995524520001709, "memory": 123633664}
+{"run": 1, "operation": "read", "name": "nsv.load(f), pure Python", "file": "dictionary", "seconds": 0.27135031600005277, "memory": 94863360}
+{"run": 1, "operation": "read", "name": "json.load(f)", "file": "flights-x8", "seconds": 5.145892219000189, "memory": 3383767040}
+{"run": 1, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "champernowne", "seconds": 2.2679508920000444, "memory": 342716416}
+{"run": 1, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "champernowne", "seconds": 2.161496124999985, "memory": 225280}
+{"run": 1, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "dictionary", "seconds": 0.29525472799991803, "memory": 135168}
+{"run": 1, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights", "seconds": 1.0471911150000324, "memory": 915931136}
+{"run": 1, "operation": "read", "name": "list(csv.reader(f))", "file": "flights", "seconds": 0.9002630150000641, "memory": 372178944}
+{"run": 1, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "flights", "seconds": 0.39768721099994764, "memory": 101752832}
+{"run": 1, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-4th", "seconds": 0.17972705699980907, "memory": 94117888}
+{"run": 1, "operation": "read", "name": "json.load(f)", "file": "champernowne", "seconds": 3.469022361999805, "memory": 1722007552}
+{"run": 1, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-4th", "seconds": 0.26960552800005644, "memory": 229994496}
+{"run": 1, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "flights", "seconds": 0.5492799410001226, "memory": 28672}
+{"run": 1, "operation": "write", "name": "nsv.dump(rows, f)", "file": "flights", "seconds": 0.6859182769999279, "memory": 28672}
+{"run": 1, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-16th", "seconds": 0.03849300499996389, "memory": 135168}
+{"run": 1, "operation": "read", "name": "list(csv.reader(f))", "file": "source_code", "seconds": 0.214199471000029, "memory": 26476544}
+{"run": 1, "operation": "read", "name": "nsv.load(f), Rust", "file": "dictionary", "seconds": 0.2736541760000364, "memory": 172761088}
+{"run": 1, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "champernowne", "seconds": 4.621443322000005, "memory": 1521647616}
+{"run": 1, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "source_code", "seconds": 0.35334713499992176, "memory": 4149248}
+{"run": 1, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-16th", "seconds": 0.05499371400014752, "memory": 22802432}
+{"run": 1, "operation": "read", "name": "json.load(f)", "file": "flights", "seconds": 0.6561712610000541, "memory": 423829504}
+{"run": 1, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x4", "seconds": 4.524938908999957, "memory": 3446837248}
+{"run": 1, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-16th", "seconds": 0.06640575200003695, "memory": 29356032}
+{"run": 1, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x4", "seconds": 1.7846382969999013, "memory": 135168}
+{"run": 1, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "champernowne", "seconds": 4.508741250999947, "memory": 887619584}
+{"run": 1, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "source_code", "seconds": 0.21340906999989784, "memory": 3407872}
+{"run": 1, "operation": "read", "name": "nsv.load(f), Rust", "file": "source_code", "seconds": 0.18414362900011838, "memory": 156327936}
+{"run": 1, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x4", "seconds": 5.474849433999907, "memory": 69632}
+{"run": 1, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x8", "seconds": 13.33134050999979, "memory": 69632}
+{"run": 1, "operation": "read", "name": "json.load(f)", "file": "source_code", "seconds": 0.3029423670000142, "memory": 119132160}
+{"run": 1, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "source_code", "seconds": 0.187939649999862, "memory": 118808576}
+{"run": 1, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "flights", "seconds": 0.8753864739999244, "memory": 400158720}
+{"run": 1, "operation": "read", "name": "json.load(f)", "file": "flights-4th", "seconds": 0.1403018470000461, "memory": 106754048}
+{"run": 1, "operation": "read", "name": "nsv.load(f), pure Python", "file": "champernowne", "seconds": 17.30798280199997, "memory": 2438168576}
+{"run": 1, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "flights", "seconds": 0.8118671459999405, "memory": 85102592}
+{"run": 1, "operation": "read", "name": "json.load(f)", "file": "flights-16th", "seconds": 0.05054602400014119, "memory": 25726976}
+{"run": 1, "operation": "read", "name": "list(csv.reader(f))", "file": "dictionary", "seconds": 0.18205238500013365, "memory": 71540736}
+{"run": 1, "operation": "read", "name": "nsv.load(f), pure Python", "file": "source_code", "seconds": 1.1482294239999646, "memory": 138637312}
+{"run": 1, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "dictionary", "seconds": 0.09917822700003853, "memory": 45056}
+{"run": 1, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "dictionary", "seconds": 0.237199321999924, "memory": 75001856}
+{"run": 1, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-4th", "seconds": 0.32960974599996007, "memory": 69632}
+{"run": 1, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-4th", "seconds": 0.11292704299989964, "memory": 135168}
+{"run": 1, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "dictionary", "seconds": 0.1670424669998738, "memory": 22716416}
+{"run": 1, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "source_code", "seconds": 0.15922066799998902, "memory": 116416512}
+{"run": 1, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-16th", "seconds": 0.06889583799988941, "memory": 55832576}
+{"run": 1, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights", "seconds": 0.4603044680000039, "memory": 135168}
+{"run": 2, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "flights", "seconds": 0.7274590350000381, "memory": 85110784}
+{"run": 2, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "flights", "seconds": 0.8659027379999316, "memory": 400158720}
+{"run": 2, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-4th", "seconds": 0.18016237699998783, "memory": 94117888}
+{"run": 2, "operation": "read", "name": "json.load(f)", "file": "dictionary", "seconds": 0.14566274399999202, "memory": 86638592}
+{"run": 2, "operation": "write", "name": "nsv.dump(rows, f)", "file": "source_code", "seconds": 0.06428514899994298, "memory": 3719168}
+{"run": 2, "operation": "read", "name": "json.load(f)", "file": "champernowne", "seconds": 3.9207433149999815, "memory": 1722007552}
+{"run": 2, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "champernowne", "seconds": 2.23854551799991, "memory": 225280}
+{"run": 2, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "source_code", "seconds": 0.12565627399999357, "memory": 116416512}
+{"run": 2, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "flights", "seconds": 0.38311129599992455, "memory": 101797888}
+{"run": 2, "operation": "read", "name": "json.load(f)", "file": "flights-x4", "seconds": 2.2828341990000354, "memory": 1692405760}
+{"run": 2, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "dictionary", "seconds": 0.2116408770000362, "memory": 75104256}
+{"run": 2, "operation": "read", "name": "list(csv.reader(f))", "file": "source_code", "seconds": 0.20302689300001475, "memory": 26476544}
+{"run": 2, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "champernowne", "seconds": 4.18715827799997, "memory": 887582720}
+{"run": 2, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x8", "seconds": 9.829236464999894, "memory": 2975911936}
+{"run": 2, "operation": "read", "name": "json.load(f)", "file": "flights-x8", "seconds": 4.66347665100011, "memory": 3383779328}
+{"run": 2, "operation": "write", "name": "nsv.dump(rows, f)", "file": "flights", "seconds": 0.7836737259999609, "memory": 28672}
+{"run": 2, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x4", "seconds": 4.901605564999954, "memory": 69632}
+{"run": 2, "operation": "write", "name": "nsv.dump(rows, f)", "file": "champernowne", "seconds": 5.293583637999973, "memory": 143360}
+{"run": 2, "operation": "read", "name": "list(csv.reader(f))", "file": "flights", "seconds": 0.8274341460000869, "memory": 372113408}
+{"run": 2, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x4", "seconds": 7.134826835000013, "memory": 1828978688}
+{"run": 2, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x8", "seconds": 8.037651028000028, "memory": 7095660544}
+{"run": 2, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "champernowne", "seconds": 9.66105274000006, "memory": 69632}
+{"run": 2, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "champernowne", "seconds": 2.8009470219999457, "memory": 135168}
+{"run": 2, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-4th", "seconds": 0.3012632819998089, "memory": 69632}
+{"run": 2, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-4th", "seconds": 0.2724148349998359, "memory": 229928960}
+{"run": 2, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-16th", "seconds": 0.05878483799983769, "memory": 22802432}
+{"run": 2, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "dictionary", "seconds": 0.10957047800002329, "memory": 22720512}
+{"run": 2, "operation": "read", "name": "list(csv.reader(f))", "file": "dictionary", "seconds": 0.18351398000004338, "memory": 71540736}
+{"run": 2, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "dictionary", "seconds": 0.15315834800003358, "memory": 135168}
+{"run": 2, "operation": "read", "name": "nsv.load(f), pure Python", "file": "source_code", "seconds": 1.1285475849999784, "memory": 138637312}
+{"run": 2, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-4th", "seconds": 0.3050580629999331, "memory": 123633664}
+{"run": 2, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights", "seconds": 1.2424409350001042, "memory": 69632}
+{"run": 2, "operation": "read", "name": "json.load(f)", "file": "flights", "seconds": 0.5940554070000417, "memory": 423624704}
+{"run": 2, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x4", "seconds": 1.8228317889997925, "memory": 135168}
+{"run": 2, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "dictionary", "seconds": 0.10772367899994606, "memory": 49152}
+{"run": 2, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "champernowne", "seconds": 4.601398195999991, "memory": 1521532928}
+{"run": 2, "operation": "read", "name": "nsv.load(f), pure Python", "file": "dictionary", "seconds": 0.2578856480001832, "memory": 95051776}
+{"run": 2, "operation": "write", "name": "nsv.dump(rows, f)", "file": "dictionary", "seconds": 0.20196005699995112, "memory": 45056}
+{"run": 2, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "champernowne", "seconds": 2.070074088999945, "memory": 342716416}
+{"run": 2, "operation": "read", "name": "nsv.load(f), pure Python", "file": "champernowne", "seconds": 20.421344080999916, "memory": 2438172672}
+{"run": 2, "operation": "read", "name": "json.load(f)", "file": "source_code", "seconds": 0.19573623000019325, "memory": 119132160}
+{"run": 2, "operation": "read", "name": "nsv.load(f), Rust", "file": "source_code", "seconds": 0.20058098499998778, "memory": 156332032}
+{"run": 2, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "source_code", "seconds": 0.17891999699986627, "memory": 128614400}
+{"run": 2, "operation": "read", "name": "json.load(f)", "file": "flights-16th", "seconds": 0.07355060899999444, "memory": 25726976}
+{"run": 2, "operation": "read", "name": "list(csv.reader(f))", "file": "champernowne", "seconds": 8.290094461999843, "memory": 1550819328}
+{"run": 2, "operation": "read", "name": "nsv.load(f), Rust", "file": "champernowne", "seconds": 4.597276082000008, "memory": 3483865088}
+{"run": 2, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "dictionary", "seconds": 0.17307516099981513, "memory": 17993728}
+{"run": 2, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x4", "seconds": 4.752830358999972, "memory": 3446763520}
+{"run": 2, "operation": "read", "name": "nsv.load(f), Rust", "file": "dictionary", "seconds": 0.2565702740000688, "memory": 172826624}
+{"run": 2, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights", "seconds": 0.44477271899995685, "memory": 135168}
+{"run": 2, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "source_code", "seconds": 0.37024748199996793, "memory": 4149248}
+{"run": 2, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-16th", "seconds": 0.029133856000044034, "memory": 135168}
+{"run": 2, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-16th", "seconds": 0.07647081000004619, "memory": 69632}
+{"run": 2, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-16th", "seconds": 0.07773061799980496, "memory": 55832576}
+{"run": 2, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-16th", "seconds": 0.0739359690001038, "memory": 29356032}
+{"run": 2, "operation": "read", "name": "json.load(f)", "file": "flights-4th", "seconds": 0.1492228349998186, "memory": 106758144}
+{"run": 2, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x8", "seconds": 3.6153983720000724, "memory": 135168}
+{"run": 2, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x8", "seconds": 9.876465641000095, "memory": 69632}
+{"run": 2, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x8", "seconds": 17.67504640800007, "memory": 3658727424}
+{"run": 2, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x4", "seconds": 4.177918369999816, "memory": 1488109568}
+{"run": 2, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "source_code", "seconds": 0.19776380099983726, "memory": 118898688}
+{"run": 2, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "dictionary", "seconds": 0.2972808989998157, "memory": 135168}
+{"run": 2, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-4th", "seconds": 0.11201657400010845, "memory": 135168}
+{"run": 2, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights", "seconds": 1.4089292840001235, "memory": 465436672}
+{"run": 2, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "source_code", "seconds": 0.20295946200008075, "memory": 3407872}
+{"run": 2, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights", "seconds": 1.1149151649999567, "memory": 915865600}
+{"run": 2, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "source_code", "seconds": 1.0139242560001094, "memory": 8126464}
+{"run": 2, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "flights", "seconds": 0.5747713700000077, "memory": 28672}
+{"run": 3, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-16th", "seconds": 0.04682355299996743, "memory": 135168}
+{"run": 3, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "flights", "seconds": 0.41098405299999285, "memory": 101748736}
+{"run": 3, "operation": "write", "name": "nsv.dump(rows, f)", "file": "dictionary", "seconds": 0.20821587099999306, "memory": 49152}
+{"run": 3, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-4th", "seconds": 0.31443438899987086, "memory": 69632}
+{"run": 3, "operation": "read", "name": "json.load(f)", "file": "flights-x8", "seconds": 4.5777650729999095, "memory": 3383910400}
+{"run": 3, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "champernowne", "seconds": 2.309745500999952, "memory": 225280}
+{"run": 3, "operation": "read", "name": "nsv.load(f), pure Python", "file": "champernowne", "seconds": 17.504681425999934, "memory": 2438172672}
+{"run": 3, "operation": "read", "name": "list(csv.reader(f))", "file": "champernowne", "seconds": 7.862059693999981, "memory": 1550802944}
+{"run": 3, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "dictionary", "seconds": 0.11109333500007779, "memory": 45056}
+{"run": 3, "operation": "read", "name": "json.load(f)", "file": "dictionary", "seconds": 0.14843590800001039, "memory": 86638592}
+{"run": 3, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights", "seconds": 1.3140833939999084, "memory": 69632}
+{"run": 3, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "flights", "seconds": 0.5842350140001145, "memory": 28672}
+{"run": 3, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "flights", "seconds": 0.8742515449998791, "memory": 400158720}
+{"run": 3, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x8", "seconds": 16.82121137000013, "memory": 3658735616}
+{"run": 3, "operation": "read", "name": "list(csv.reader(f))", "file": "dictionary", "seconds": 0.19927680199998576, "memory": 71544832}
+{"run": 3, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x8", "seconds": 9.642258944000105, "memory": 2975907840}
+{"run": 3, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "champernowne", "seconds": 4.206115436000118, "memory": 887582720}
+{"run": 3, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-16th", "seconds": 0.08963302699999076, "memory": 69632}
+{"run": 3, "operation": "read", "name": "nsv.load(f), Rust", "file": "dictionary", "seconds": 0.23987210399991454, "memory": 172830720}
+{"run": 3, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-16th", "seconds": 0.0377802430000429, "memory": 22798336}
+{"run": 3, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x8", "seconds": 8.220464958000093, "memory": 7095652352}
+{"run": 3, "operation": "read", "name": "list(csv.reader(f))", "file": "flights", "seconds": 0.9007389149999199, "memory": 372174848}
+{"run": 3, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "dictionary", "seconds": 0.1507261809999818, "memory": 17993728}
+{"run": 3, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x8", "seconds": 3.6488201340000614, "memory": 135168}
+{"run": 3, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-16th", "seconds": 0.06475391799995123, "memory": 55828480}
+{"run": 3, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x4", "seconds": 4.326577402999874, "memory": 3446824960}
+{"run": 3, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-4th", "seconds": 0.10865770200007319, "memory": 135168}
+{"run": 3, "operation": "write", "name": "nsv.dump(rows, f)", "file": "flights", "seconds": 0.6621420080000462, "memory": 28672}
+{"run": 3, "operation": "read", "name": "json.load(f)", "file": "source_code", "seconds": 0.19759428599991224, "memory": 119132160}
+{"run": 3, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x4", "seconds": 4.199668309000117, "memory": 1488109568}
+{"run": 3, "operation": "write", "name": "nsv.dump(rows, f)", "file": "source_code", "seconds": 0.05853044900004534, "memory": 3719168}
+{"run": 3, "operation": "write", "name": "nsv.dump(rows, f)", "file": "champernowne", "seconds": 5.210778422999965, "memory": 143360}
+{"run": 3, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-4th", "seconds": 0.18212860700009514, "memory": 94113792}
+{"run": 3, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x8", "seconds": 9.723592150000059, "memory": 69632}
+{"run": 3, "operation": "read", "name": "json.load(f)", "file": "champernowne", "seconds": 3.8050391289998515, "memory": 1722007552}
+{"run": 3, "operation": "read", "name": "nsv.load(f), pure Python", "file": "source_code", "seconds": 1.1318332589999045, "memory": 138637312}
+{"run": 3, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights", "seconds": 0.4469002759999512, "memory": 131072}
+{"run": 3, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "champernowne", "seconds": 4.4711143899999115, "memory": 1521643520}
+{"run": 3, "operation": "read", "name": "json.load(f)", "file": "flights-x4", "seconds": 2.237804474000086, "memory": 1692418048}
+{"run": 3, "operation": "read", "name": "json.load(f)", "file": "flights-4th", "seconds": 0.14199281600008362, "memory": 106676224}
+{"run": 3, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-4th", "seconds": 0.2510600309999518, "memory": 229994496}
+{"run": 3, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "champernowne", "seconds": 2.695889212000111, "memory": 135168}
+{"run": 3, "operation": "read", "name": "nsv.load(f), Rust", "file": "source_code", "seconds": 0.20462045400017814, "memory": 156262400}
+{"run": 3, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x4", "seconds": 7.329162333000113, "memory": 1829883904}
+{"run": 3, "operation": "read", "name": "json.load(f)", "file": "flights", "seconds": 0.5677014909999798, "memory": 423698432}
+{"run": 3, "operation": "read", "name": "nsv.load(f), pure Python", "file": "dictionary", "seconds": 0.26811528700000054, "memory": 95051776}
+{"run": 3, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "source_code", "seconds": 0.28253907499993147, "memory": 3371008}
+{"run": 3, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "dictionary", "seconds": 0.3007858399998895, "memory": 135168}
+{"run": 3, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-4th", "seconds": 0.34098948299993026, "memory": 123633664}
+{"run": 3, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "flights", "seconds": 0.7844764819999455, "memory": 85106688}
+{"run": 3, "operation": "read", "name": "list(csv.reader(f))", "file": "source_code", "seconds": 0.20013496499996108, "memory": 26476544}
+{"run": 3, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "source_code", "seconds": 0.20067289799999344, "memory": 128458752}
+{"run": 3, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "dictionary", "seconds": 0.09611383999981626, "memory": 131072}
+{"run": 3, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "champernowne", "seconds": 2.1170031100000415, "memory": 342716416}
+{"run": 3, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights", "seconds": 1.365356163999877, "memory": 465506304}
+{"run": 3, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x4", "seconds": 4.850223310000047, "memory": 69632}
+{"run": 3, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x4", "seconds": 1.8076261329999852, "memory": 135168}
+{"run": 3, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights", "seconds": 1.048027110000021, "memory": 915865600}
+{"run": 3, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "source_code", "seconds": 1.0056965559999753, "memory": 8114176}
+{"run": 3, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-16th", "seconds": 0.05989944199995989, "memory": 29356032}
+{"run": 3, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "dictionary", "seconds": 0.20166310500007967, "memory": 75108352}
+{"run": 3, "operation": "read", "name": "json.load(f)", "file": "flights-16th", "seconds": 0.03162345800001276, "memory": 25726976}
+{"run": 3, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "source_code", "seconds": 0.35104273199999625, "memory": 4149248}
+{"run": 3, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "source_code", "seconds": 0.12576663799995913, "memory": 116416512}
+{"run": 3, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "dictionary", "seconds": 0.09705910399998174, "memory": 22716416}
+{"run": 3, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "champernowne", "seconds": 9.624430619999885, "memory": 69632}
+{"run": 3, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "source_code", "seconds": 0.1840623240000241, "memory": 118898688}
+{"run": 3, "operation": "read", "name": "nsv.load(f), Rust", "file": "champernowne", "seconds": 4.201571457999989, "memory": 3483951104}
+{"run": 4, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "source_code", "seconds": 0.18956681400004527, "memory": 3407872}
+{"run": 4, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "dictionary", "seconds": 0.1478724640001019, "memory": 17993728}
+{"run": 4, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-16th", "seconds": 0.07531963399992492, "memory": 65536}
+{"run": 4, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights", "seconds": 1.0576560790000258, "memory": 915996672}
+{"run": 4, "operation": "read", "name": "list(csv.reader(f))", "file": "dictionary", "seconds": 0.18220187799988707, "memory": 71548928}
+{"run": 4, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x8", "seconds": 3.638571314000046, "memory": 135168}
+{"run": 4, "operation": "read", "name": "nsv.load(f), Rust", "file": "dictionary", "seconds": 0.2536859210001694, "memory": 172765184}
+{"run": 4, "operation": "read", "name": "list(csv.reader(f))", "file": "source_code", "seconds": 0.20091778000005434, "memory": 26476544}
+{"run": 4, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "flights", "seconds": 0.5490729749999446, "memory": 28672}
+{"run": 4, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x4", "seconds": 1.820933304999926, "memory": 135168}
+{"run": 4, "operation": "read", "name": "list(csv.reader(f))", "file": "champernowne", "seconds": 7.870678401000077, "memory": 1550815232}
+{"run": 4, "operation": "read", "name": "json.load(f)", "file": "flights-16th", "seconds": 0.03198119199987559, "memory": 25726976}
+{"run": 4, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "flights", "seconds": 0.7747546470000088, "memory": 85168128}
+{"run": 4, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "flights", "seconds": 0.37870534900002895, "memory": 101748736}
+{"run": 4, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "source_code", "seconds": 1.0043425679998563, "memory": 8126464}
+{"run": 4, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x4", "seconds": 6.987707270000101, "memory": 1829765120}
+{"run": 4, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x8", "seconds": 9.907508693000182, "memory": 2975903744}
+{"run": 4, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-16th", "seconds": 0.06056416799992803, "memory": 55832576}
+{"run": 4, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "champernowne", "seconds": 2.7863695900000494, "memory": 135168}
+{"run": 4, "operation": "read", "name": "json.load(f)", "file": "flights-4th", "seconds": 0.1543421250000847, "memory": 106758144}
+{"run": 4, "operation": "read", "name": "json.load(f)", "file": "dictionary", "seconds": 0.14848808700003246, "memory": 86638592}
+{"run": 4, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "champernowne", "seconds": 4.608452341999964, "memory": 1521598464}
+{"run": 4, "operation": "read", "name": "nsv.load(f), Rust", "file": "source_code", "seconds": 0.18041116900008092, "memory": 156196864}
+{"run": 4, "operation": "write", "name": "nsv.dump(rows, f)", "file": "flights", "seconds": 0.681965296000044, "memory": 28672}
+{"run": 4, "operation": "write", "name": "nsv.dump(rows, f)", "file": "source_code", "seconds": 0.06821951400002035, "memory": 3719168}
+{"run": 4, "operation": "read", "name": "nsv.load(f), pure Python", "file": "champernowne", "seconds": 16.63107429699994, "memory": 2438160384}
+{"run": 4, "operation": "read", "name": "nsv.load(f), pure Python", "file": "dictionary", "seconds": 0.25073754300001383, "memory": 94863360}
+{"run": 4, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "dictionary", "seconds": 0.2838089269998818, "memory": 135168}
+{"run": 4, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "dictionary", "seconds": 0.2005121600000166, "memory": 75034624}
+{"run": 4, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "source_code", "seconds": 0.1658680779999031, "memory": 116416512}
+{"run": 4, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights", "seconds": 0.4369221720000951, "memory": 135168}
+{"run": 4, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-4th", "seconds": 0.21003549400006705, "memory": 94113792}
+{"run": 4, "operation": "read", "name": "json.load(f)", "file": "champernowne", "seconds": 3.4199265489999107, "memory": 1722007552}
+{"run": 4, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x8", "seconds": 16.836325509000062, "memory": 3658739712}
+{"run": 4, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "champernowne", "seconds": 9.384239951999916, "memory": 69632}
+{"run": 4, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "dictionary", "seconds": 0.09935652100011794, "memory": 135168}
+{"run": 4, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-16th", "seconds": 0.08255304299996169, "memory": 29356032}
+{"run": 4, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x4", "seconds": 4.063469227000041, "memory": 3446845440}
+{"run": 4, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "source_code", "seconds": 0.18189906099996733, "memory": 118898688}
+{"run": 4, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "dictionary", "seconds": 0.09616066700004922, "memory": 45056}
+{"run": 4, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "dictionary", "seconds": 0.10281297699998504, "memory": 22720512}
+{"run": 4, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-4th", "seconds": 0.25074911599995175, "memory": 229998592}
+{"run": 4, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights", "seconds": 1.3918220190000739, "memory": 465506304}
+{"run": 4, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "flights", "seconds": 0.8247442639999463, "memory": 400355328}
+{"run": 4, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-4th", "seconds": 0.11283352999998897, "memory": 135168}
+{"run": 4, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-4th", "seconds": 0.3176498990001164, "memory": 69632}
+{"run": 4, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x4", "seconds": 3.96184998800004, "memory": 1488109568}
+{"run": 4, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-16th", "seconds": 0.040749010999888924, "memory": 22802432}
+{"run": 4, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x8", "seconds": 8.163817397999992, "memory": 7095623680}
+{"run": 4, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x4", "seconds": 4.856501567999885, "memory": 69632}
+{"run": 4, "operation": "write", "name": "nsv.dump(rows, f)", "file": "dictionary", "seconds": 0.20024361699984183, "memory": 45056}
+{"run": 4, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-16th", "seconds": 0.02676610499997878, "memory": 135168}
+{"run": 4, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-4th", "seconds": 0.31529855700000553, "memory": 123633664}
+{"run": 4, "operation": "read", "name": "json.load(f)", "file": "flights-x4", "seconds": 2.2496576630001073, "memory": 1692405760}
+{"run": 4, "operation": "read", "name": "nsv.load(f), pure Python", "file": "source_code", "seconds": 1.1331851299999016, "memory": 138637312}
+{"run": 4, "operation": "write", "name": "nsv.dump(rows, f)", "file": "champernowne", "seconds": 5.159605851999913, "memory": 143360}
+{"run": 4, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x8", "seconds": 9.652371521000077, "memory": 69632}
+{"run": 4, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "source_code", "seconds": 0.34737511699995594, "memory": 4149248}
+{"run": 4, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights", "seconds": 1.2070704349998778, "memory": 69632}
+{"run": 4, "operation": "read", "name": "json.load(f)", "file": "flights", "seconds": 0.5980766940001558, "memory": 423829504}
+{"run": 4, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "champernowne", "seconds": 4.210258436999993, "memory": 887615488}
+{"run": 4, "operation": "read", "name": "nsv.load(f), Rust", "file": "champernowne", "seconds": 4.3679824000000735, "memory": 3483975680}
+{"run": 4, "operation": "read", "name": "json.load(f)", "file": "source_code", "seconds": 0.2148546839998744, "memory": 119132160}
+{"run": 4, "operation": "read", "name": "list(csv.reader(f))", "file": "flights", "seconds": 0.8352882669996688, "memory": 372117504}
+{"run": 4, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "champernowne", "seconds": 2.1718060119997062, "memory": 225280}
+{"run": 4, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "champernowne", "seconds": 2.056426363000355, "memory": 342720512}
+{"run": 4, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "source_code", "seconds": 0.1685492130000057, "memory": 128614400}
+{"run": 4, "operation": "read", "name": "json.load(f)", "file": "flights-x8", "seconds": 4.439492162999613, "memory": 3383910400}
+{"run": 5, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights", "seconds": 0.4363091410000379, "memory": 135168}
+{"run": 5, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "dictionary", "seconds": 0.20209494800019456, "memory": 75104256}
+{"run": 5, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x8", "seconds": 8.098072367999976, "memory": 7095558144}
+{"run": 5, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x4", "seconds": 7.199313388000064, "memory": 1828978688}
+{"run": 5, "operation": "read", "name": "nsv.load(f), Rust", "file": "dictionary", "seconds": 0.22830041600036566, "memory": 172830720}
+{"run": 5, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "flights", "seconds": 0.8284947689999171, "memory": 400289792}
+{"run": 5, "operation": "write", "name": "nsv.dump(rows, f)", "file": "dictionary", "seconds": 0.2116720770000029, "memory": 45056}
+{"run": 5, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "source_code", "seconds": 1.0164656249999098, "memory": 8126464}
+{"run": 5, "operation": "write", "name": "nsv.dump(rows, f)", "file": "champernowne", "seconds": 5.258711461000075, "memory": 143360}
+{"run": 5, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x8", "seconds": 9.23312267700021, "memory": 2975907840}
+{"run": 5, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "dictionary", "seconds": 0.1020188400002553, "memory": 49152}
+{"run": 5, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights", "seconds": 0.9605058870001812, "memory": 915935232}
+{"run": 5, "operation": "read", "name": "nsv.load(f), Rust", "file": "champernowne", "seconds": 4.246953671000028, "memory": 3484045312}
+{"run": 5, "operation": "read", "name": "list(csv.reader(f))", "file": "source_code", "seconds": 0.20218338699987726, "memory": 26476544}
+{"run": 5, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x4", "seconds": 4.972615447999942, "memory": 69632}
+{"run": 5, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "champernowne", "seconds": 2.1869989169999826, "memory": 225280}
+{"run": 5, "operation": "read", "name": "json.load(f)", "file": "champernowne", "seconds": 3.2677451929998824, "memory": 1721995264}
+{"run": 5, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "flights", "seconds": 0.7923333549997551, "memory": 85102592}
+{"run": 5, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights", "seconds": 1.386217269000099, "memory": 465506304}
+{"run": 5, "operation": "read", "name": "json.load(f)", "file": "source_code", "seconds": 0.20660347100010767, "memory": 119132160}
+{"run": 5, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-4th", "seconds": 0.2939950029999636, "memory": 123633664}
+{"run": 5, "operation": "read", "name": "list(csv.reader(f))", "file": "dictionary", "seconds": 0.17566216500017617, "memory": 71540736}
+{"run": 5, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "champernowne", "seconds": 2.0988055560001158, "memory": 342716416}
+{"run": 5, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights", "seconds": 1.2276027449997855, "memory": 69632}
+{"run": 5, "operation": "read", "name": "nsv.load(f), pure Python", "file": "champernowne", "seconds": 16.483258434999698, "memory": 2438172672}
+{"run": 5, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "dictionary", "seconds": 0.14982089400018594, "memory": 17997824}
+{"run": 5, "operation": "read", "name": "json.load(f)", "file": "flights-4th", "seconds": 0.13470745399990847, "memory": 106758144}
+{"run": 5, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x4", "seconds": 4.213389158000155, "memory": 1488109568}
+{"run": 5, "operation": "read", "name": "list(csv.reader(f))", "file": "champernowne", "seconds": 7.803350057999978, "memory": 1550819328}
+{"run": 5, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x8", "seconds": 10.75111440100045, "memory": 69632}
+{"run": 5, "operation": "read", "name": "nsv.load(f), Rust", "file": "source_code", "seconds": 0.19866443499995512, "memory": 156323840}
+{"run": 5, "operation": "read", "name": "json.load(f)", "file": "flights-x4", "seconds": 2.188671688999875, "memory": 1692418048}
+{"run": 5, "operation": "read", "name": "list(csv.reader(f))", "file": "flights", "seconds": 0.8024528480000299, "memory": 372178944}
+{"run": 5, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "champernowne", "seconds": 4.526162454999849, "memory": 1521537024}
+{"run": 5, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-16th", "seconds": 0.06307183599983546, "memory": 55832576}
+{"run": 5, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x4", "seconds": 1.7517289140000685, "memory": 135168}
+{"run": 5, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "flights", "seconds": 0.5918377370003327, "memory": 28672}
+{"run": 5, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "source_code", "seconds": 0.19675202200005515, "memory": 3407872}
+{"run": 5, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "champernowne", "seconds": 2.793809024999973, "memory": 135168}
+{"run": 5, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x4", "seconds": 4.100401769999735, "memory": 3446857728}
+{"run": 5, "operation": "write", "name": "nsv.dump(rows, f)", "file": "source_code", "seconds": 0.054926474999774655, "memory": 3719168}
+{"run": 5, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "flights", "seconds": 0.38662434500020026, "memory": 101752832}
+{"run": 5, "operation": "read", "name": "json.load(f)", "file": "flights-16th", "seconds": 0.02999281099982909, "memory": 25726976}
+{"run": 5, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "champernowne", "seconds": 9.097716082999796, "memory": 69632}
+{"run": 5, "operation": "read", "name": "json.load(f)", "file": "flights", "seconds": 0.6408060429998841, "memory": 423829504}
+{"run": 5, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "dictionary", "seconds": 0.29157707500007746, "memory": 135168}
+{"run": 5, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "dictionary", "seconds": 0.17967727599989303, "memory": 22679552}
+{"run": 5, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "source_code", "seconds": 0.14151050700002088, "memory": 116416512}
+{"run": 5, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-16th", "seconds": 0.02745247399980144, "memory": 135168}
+{"run": 5, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-4th", "seconds": 0.30173061400000734, "memory": 69632}
+{"run": 5, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-4th", "seconds": 0.16829216000041924, "memory": 94056448}
+{"run": 5, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-4th", "seconds": 0.26091666599995733, "memory": 229928960}
+{"run": 5, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "source_code", "seconds": 0.20684838099987246, "memory": 118898688}
+{"run": 5, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-4th", "seconds": 0.11063046399976884, "memory": 135168}
+{"run": 5, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-16th", "seconds": 0.053025897000225086, "memory": 22863872}
+{"run": 5, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "source_code", "seconds": 0.34568308899997646, "memory": 4149248}
+{"run": 5, "operation": "read", "name": "json.load(f)", "file": "flights-x8", "seconds": 4.399192314999709, "memory": 3383820288}
+{"run": 5, "operation": "read", "name": "nsv.load(f), pure Python", "file": "source_code", "seconds": 1.1086940250002044, "memory": 138637312}
+{"run": 5, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-16th", "seconds": 0.05948866100015948, "memory": 29356032}
+{"run": 5, "operation": "write", "name": "nsv.dump(rows, f)", "file": "flights", "seconds": 0.6542434620000677, "memory": 28672}
+{"run": 5, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "champernowne", "seconds": 4.169104204000178, "memory": 887582720}
+{"run": 5, "operation": "read", "name": "json.load(f)", "file": "dictionary", "seconds": 0.1512168929998552, "memory": 86638592}
+{"run": 5, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "dictionary", "seconds": 0.09781804399972316, "memory": 135168}
+{"run": 5, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x8", "seconds": 17.23578624899983, "memory": 3658735616}
+{"run": 5, "operation": "read", "name": "nsv.load(f), pure Python", "file": "dictionary", "seconds": 0.26135941399979856, "memory": 95051776}
+{"run": 5, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "source_code", "seconds": 0.17308466499980568, "memory": 128614400}
+{"run": 5, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x8", "seconds": 3.6070712230002755, "memory": 135168}
+{"run": 5, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-16th", "seconds": 0.07609100000036051, "memory": 69632}
+{"run": 6, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "source_code", "seconds": 0.3572452839998732, "memory": 4149248}
+{"run": 6, "operation": "read", "name": "json.load(f)", "file": "flights-16th", "seconds": 0.03886610000017754, "memory": 25821184}
+{"run": 6, "operation": "write", "name": "nsv.dump(rows, f)", "file": "flights", "seconds": 0.6658612979999816, "memory": 28672}
+{"run": 6, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-4th", "seconds": 0.2516011239999898, "memory": 229928960}
+{"run": 6, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x4", "seconds": 4.1038926979999815, "memory": 3446894592}
+{"run": 6, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "flights", "seconds": 0.7417149240000072, "memory": 85110784}
+{"run": 6, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-4th", "seconds": 0.2092849919999935, "memory": 94056448}
+{"run": 6, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "flights", "seconds": 0.40856827000015983, "memory": 101752832}
+{"run": 6, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "champernowne", "seconds": 2.1643909129998065, "memory": 225280}
+{"run": 6, "operation": "read", "name": "list(csv.reader(f))", "file": "flights", "seconds": 0.8397078389998569, "memory": 372178944}
+{"run": 6, "operation": "read", "name": "nsv.load(f), pure Python", "file": "source_code", "seconds": 1.125070906000019, "memory": 138637312}
+{"run": 6, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "champernowne", "seconds": 2.55060066499982, "memory": 135168}
+{"run": 6, "operation": "read", "name": "json.load(f)", "file": "champernowne", "seconds": 3.4320182589999604, "memory": 1722003456}
+{"run": 6, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-4th", "seconds": 0.30952083400006813, "memory": 123752448}
+{"run": 6, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "dictionary", "seconds": 0.20585242700008166, "memory": 75038720}
+{"run": 6, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "dictionary", "seconds": 0.09991297099986696, "memory": 22720512}
+{"run": 6, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights", "seconds": 1.3305466819997491, "memory": 69632}
+{"run": 6, "operation": "read", "name": "json.load(f)", "file": "flights-4th", "seconds": 0.13026149899997108, "memory": 106758144}
+{"run": 6, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x8", "seconds": 3.4633637760002784, "memory": 135168}
+{"run": 6, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "source_code", "seconds": 0.18136896900023203, "memory": 118898688}
+{"run": 6, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x8", "seconds": 9.50202013199987, "memory": 69632}
+{"run": 6, "operation": "write", "name": "nsv.dump(rows, f)", "file": "champernowne", "seconds": 5.24346812199974, "memory": 143360}
+{"run": 6, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "source_code", "seconds": 0.17719249299989315, "memory": 128679936}
+{"run": 6, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights", "seconds": 1.108366149000176, "memory": 915865600}
+{"run": 6, "operation": "read", "name": "json.load(f)", "file": "flights-x8", "seconds": 4.7592651270001625, "memory": 3383910400}
+{"run": 6, "operation": "read", "name": "list(csv.reader(f))", "file": "source_code", "seconds": 0.30392089899987695, "memory": 26476544}
+{"run": 6, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "source_code", "seconds": 0.19928652499993404, "memory": 3457024}
+{"run": 6, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-16th", "seconds": 0.057293983999898046, "memory": 22802432}
+{"run": 6, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "champernowne", "seconds": 2.1378263900001, "memory": 342700032}
+{"run": 6, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-16th", "seconds": 0.06639363899967066, "memory": 55898112}
+{"run": 6, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-16th", "seconds": 0.02752959400004329, "memory": 135168}
+{"run": 6, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-16th", "seconds": 0.11316993099990214, "memory": 29356032}
+{"run": 6, "operation": "read", "name": "list(csv.reader(f))", "file": "champernowne", "seconds": 9.245349203999922, "memory": 1550819328}
+{"run": 6, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights", "seconds": 2.01541710399988, "memory": 465506304}
+{"run": 6, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "champernowne", "seconds": 4.699094260000038, "memory": 1521516544}
+{"run": 6, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x4", "seconds": 1.9246784030001436, "memory": 135168}
+{"run": 6, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "dictionary", "seconds": 0.1556017470002189, "memory": 17993728}
+{"run": 6, "operation": "write", "name": "nsv.dump(rows, f)", "file": "dictionary", "seconds": 0.20755406399985077, "memory": 45056}
+{"run": 6, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights", "seconds": 0.7830913979996694, "memory": 135168}
+{"run": 6, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-4th", "seconds": 0.11469629800012626, "memory": 135168}
+{"run": 6, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x4", "seconds": 8.185872327000197, "memory": 1828978688}
+{"run": 6, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x4", "seconds": 5.144450488000075, "memory": 69632}
+{"run": 6, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-16th", "seconds": 0.078433091000079, "memory": 69632}
+{"run": 6, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "dictionary", "seconds": 0.2931203769999229, "memory": 135168}
+{"run": 6, "operation": "read", "name": "nsv.load(f), Rust", "file": "dictionary", "seconds": 0.2626102770000216, "memory": 172699648}
+{"run": 6, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "flights", "seconds": 0.8903372499999023, "memory": 400416768}
+{"run": 6, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-4th", "seconds": 0.35170086299967807, "memory": 69632}
+{"run": 6, "operation": "read", "name": "nsv.load(f), pure Python", "file": "champernowne", "seconds": 16.32193241999994, "memory": 2439090176}
+{"run": 6, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "flights", "seconds": 0.61522559299965, "memory": 28672}
+{"run": 6, "operation": "write", "name": "nsv.dump(rows, f)", "file": "source_code", "seconds": 0.05629344699991634, "memory": 3719168}
+{"run": 6, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "dictionary", "seconds": 0.09973133800031064, "memory": 45056}
+{"run": 6, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x8", "seconds": 9.711319130999982, "memory": 2975883264}
+{"run": 6, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x8", "seconds": 17.929964483000276, "memory": 3658739712}
+{"run": 6, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "source_code", "seconds": 0.12575096799992025, "memory": 116416512}
+{"run": 6, "operation": "read", "name": "list(csv.reader(f))", "file": "dictionary", "seconds": 0.1878452969999671, "memory": 71540736}
+{"run": 6, "operation": "read", "name": "json.load(f)", "file": "source_code", "seconds": 0.27156360000026325, "memory": 119132160}
+{"run": 6, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x8", "seconds": 8.734882136999659, "memory": 7095586816}
+{"run": 6, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x4", "seconds": 4.2631991160001235, "memory": 1488113664}
+{"run": 6, "operation": "read", "name": "json.load(f)", "file": "flights-x4", "seconds": 2.30526580500009, "memory": 1692418048}
+{"run": 6, "operation": "read", "name": "json.load(f)", "file": "flights", "seconds": 0.6392937450000318, "memory": 423698432}
+{"run": 6, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "dictionary", "seconds": 0.16093044700028258, "memory": 135168}
+{"run": 6, "operation": "read", "name": "nsv.load(f), Rust", "file": "source_code", "seconds": 0.1870639960002336, "memory": 156262400}
+{"run": 6, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "source_code", "seconds": 1.02210692799963, "memory": 8126464}
+{"run": 6, "operation": "read", "name": "nsv.load(f), pure Python", "file": "dictionary", "seconds": 0.3912521359998209, "memory": 95051776}
+{"run": 6, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "champernowne", "seconds": 9.485417223999775, "memory": 69632}
+{"run": 6, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "champernowne", "seconds": 4.327185355999973, "memory": 887582720}
+{"run": 6, "operation": "read", "name": "json.load(f)", "file": "dictionary", "seconds": 0.16556307500013645, "memory": 86638592}
+{"run": 6, "operation": "read", "name": "nsv.load(f), Rust", "file": "champernowne", "seconds": 4.544712089000313, "memory": 3483979776}
+{"run": 7, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "champernowne", "seconds": 2.6836730160002844, "memory": 135168}
+{"run": 7, "operation": "read", "name": "json.load(f)", "file": "flights-4th", "seconds": 0.1635278969997671, "memory": 106758144}
+{"run": 7, "operation": "write", "name": "nsv.dump(rows, f)", "file": "source_code", "seconds": 0.06215400499968382, "memory": 3719168}
+{"run": 7, "operation": "read", "name": "nsv.load(f), pure Python", "file": "source_code", "seconds": 1.1355670200000532, "memory": 138637312}
+{"run": 7, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-4th", "seconds": 0.2809165099997699, "memory": 229994496}
+{"run": 7, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "source_code", "seconds": 1.014370880000115, "memory": 8126464}
+{"run": 7, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x4", "seconds": 4.32175174699978, "memory": 1488113664}
+{"run": 7, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "champernowne", "seconds": 2.2390705330003584, "memory": 225280}
+{"run": 7, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x8", "seconds": 8.24911851600018, "memory": 7095570432}
+{"run": 7, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "flights", "seconds": 0.7787948790000883, "memory": 85106688}
+{"run": 7, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "source_code", "seconds": 0.14177578700036975, "memory": 116305920}
+{"run": 7, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "champernowne", "seconds": 4.35990957399963, "memory": 887590912}
+{"run": 7, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "champernowne", "seconds": 2.1515952170002492, "memory": 342716416}
+{"run": 7, "operation": "write", "name": "nsv.dump(rows, f)", "file": "dictionary", "seconds": 0.2047508559999187, "memory": 45056}
+{"run": 7, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-16th", "seconds": 0.0645550600002025, "memory": 55701504}
+{"run": 7, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "flights", "seconds": 0.398451600000044, "memory": 101748736}
+{"run": 7, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-16th", "seconds": 0.027849196999795822, "memory": 135168}
+{"run": 7, "operation": "read", "name": "json.load(f)", "file": "flights-16th", "seconds": 0.032639193999784766, "memory": 25726976}
+{"run": 7, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-4th", "seconds": 0.33467847600013556, "memory": 69632}
+{"run": 7, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-16th", "seconds": 0.1601544099999046, "memory": 69632}
+{"run": 7, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "flights", "seconds": 0.5649206359998971, "memory": 28672}
+{"run": 7, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "dictionary", "seconds": 0.09889451900016866, "memory": 22716416}
+{"run": 7, "operation": "read", "name": "nsv.load(f), Rust", "file": "source_code", "seconds": 0.1893442310001774, "memory": 156323840}
+{"run": 7, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "source_code", "seconds": 0.19162448700035384, "memory": 128614400}
+{"run": 7, "operation": "read", "name": "list(csv.reader(f))", "file": "champernowne", "seconds": 7.725342440000077, "memory": 1550819328}
+{"run": 7, "operation": "read", "name": "json.load(f)", "file": "dictionary", "seconds": 0.17753873899982864, "memory": 86638592}
+{"run": 7, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x4", "seconds": 4.863521469999796, "memory": 69632}
+{"run": 7, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "source_code", "seconds": 0.19498743199983437, "memory": 3407872}
+{"run": 7, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x4", "seconds": 4.143706793000092, "memory": 3446906880}
+{"run": 7, "operation": "read", "name": "json.load(f)", "file": "flights", "seconds": 0.6258600779997323, "memory": 423829504}
+{"run": 7, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "source_code", "seconds": 0.18597129400041013, "memory": 118898688}
+{"run": 7, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights", "seconds": 1.2386293499998828, "memory": 69632}
+{"run": 7, "operation": "read", "name": "list(csv.reader(f))", "file": "dictionary", "seconds": 0.21750666400021146, "memory": 71540736}
+{"run": 7, "operation": "write", "name": "nsv.dump(rows, f)", "file": "flights", "seconds": 0.7309237189997475, "memory": 28672}
+{"run": 7, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x4", "seconds": 1.873593358999642, "memory": 135168}
+{"run": 7, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "flights", "seconds": 0.8552208959999916, "memory": 400285696}
+{"run": 7, "operation": "write", "name": "nsv.dump(rows, f)", "file": "champernowne", "seconds": 5.223479377999865, "memory": 143360}
+{"run": 7, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "source_code", "seconds": 0.34136083800012784, "memory": 4149248}
+{"run": 7, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "dictionary", "seconds": 0.20157997800015437, "memory": 75026432}
+{"run": 7, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-4th", "seconds": 0.11002435499995045, "memory": 131072}
+{"run": 7, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "dictionary", "seconds": 0.09391739500006224, "memory": 135168}
+{"run": 7, "operation": "read", "name": "json.load(f)", "file": "champernowne", "seconds": 3.4536145649999526, "memory": 1722007552}
+{"run": 7, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x8", "seconds": 9.264048903000003, "memory": 2975821824}
+{"run": 7, "operation": "read", "name": "nsv.load(f), Rust", "file": "dictionary", "seconds": 0.23283785399962653, "memory": 172695552}
+{"run": 7, "operation": "read", "name": "nsv.load(f), pure Python", "file": "champernowne", "seconds": 16.583631154999694, "memory": 2438172672}
+{"run": 7, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x8", "seconds": 9.574792917000195, "memory": 69632}
+{"run": 7, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "dictionary", "seconds": 0.11143282500006535, "memory": 49152}
+{"run": 7, "operation": "read", "name": "json.load(f)", "file": "source_code", "seconds": 0.21657286599975123, "memory": 119132160}
+{"run": 7, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights", "seconds": 1.3309976190003, "memory": 465506304}
+{"run": 7, "operation": "read", "name": "nsv.load(f), Rust", "file": "champernowne", "seconds": 4.205581919999986, "memory": 3483828224}
+{"run": 7, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "dictionary", "seconds": 0.28758294399995066, "memory": 135168}
+{"run": 7, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x4", "seconds": 7.499042258999907, "memory": 1828978688}
+{"run": 7, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "champernowne", "seconds": 9.225637493999784, "memory": 69632}
+{"run": 7, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "dictionary", "seconds": 0.15708470499976102, "memory": 17866752}
+{"run": 7, "operation": "read", "name": "nsv.load(f), pure Python", "file": "dictionary", "seconds": 0.24954566600035832, "memory": 95051776}
+{"run": 7, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-16th", "seconds": 0.058852654000020266, "memory": 29356032}
+{"run": 7, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights", "seconds": 0.4489980060002381, "memory": 135168}
+{"run": 7, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-4th", "seconds": 0.16964572999995653, "memory": 94113792}
+{"run": 7, "operation": "read", "name": "list(csv.reader(f))", "file": "flights", "seconds": 0.8401521119999416, "memory": 372113408}
+{"run": 7, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x8", "seconds": 16.451590069000304, "memory": 3658739712}
+{"run": 7, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "champernowne", "seconds": 4.508423224000126, "memory": 1521545216}
+{"run": 7, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights", "seconds": 0.9925746809999509, "memory": 915865600}
+{"run": 7, "operation": "read", "name": "json.load(f)", "file": "flights-x8", "seconds": 4.61936197499972, "memory": 3383910400}
+{"run": 7, "operation": "read", "name": "json.load(f)", "file": "flights-x4", "seconds": 2.3176330910000615, "memory": 1692282880}
+{"run": 7, "operation": "read", "name": "list(csv.reader(f))", "file": "source_code", "seconds": 0.20401370199988378, "memory": 26460160}
+{"run": 7, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-4th", "seconds": 0.29021998000007443, "memory": 123633664}
+{"run": 7, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x8", "seconds": 3.5462395989998186, "memory": 135168}
+{"run": 7, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-16th", "seconds": 0.047276832000079594, "memory": 22802432}
+{"run": 8, "operation": "read", "name": "json.load(f)", "file": "flights-16th", "seconds": 0.04174516200009748, "memory": 25726976}
+{"run": 8, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "flights", "seconds": 0.8707002979999743, "memory": 400285696}
+{"run": 8, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights", "seconds": 0.4392629269996178, "memory": 135168}
+{"run": 8, "operation": "read", "name": "nsv.load(f), Rust", "file": "champernowne", "seconds": 4.341269635000117, "memory": 3483877376}
+{"run": 8, "operation": "read", "name": "nsv.load(f), pure Python", "file": "source_code", "seconds": 1.128203294999821, "memory": 138637312}
+{"run": 8, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x8", "seconds": 8.264832681000371, "memory": 7095590912}
+{"run": 8, "operation": "read", "name": "nsv.load(f), Rust", "file": "dictionary", "seconds": 0.23420455499990567, "memory": 172896256}
+{"run": 8, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "dictionary", "seconds": 0.09766675899982147, "memory": 135168}
+{"run": 8, "operation": "read", "name": "json.load(f)", "file": "flights-x8", "seconds": 4.823698993000107, "memory": 3383767040}
+{"run": 8, "operation": "write", "name": "nsv.dump(rows, f)", "file": "flights", "seconds": 0.6646433060000163, "memory": 28672}
+{"run": 8, "operation": "read", "name": "json.load(f)", "file": "dictionary", "seconds": 0.1430702980001115, "memory": 86638592}
+{"run": 8, "operation": "read", "name": "nsv.load(f), pure Python", "file": "champernowne", "seconds": 16.83133798200015, "memory": 2438172672}
+{"run": 8, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x4", "seconds": 4.1069634310001675, "memory": 1488113664}
+{"run": 8, "operation": "read", "name": "json.load(f)", "file": "flights", "seconds": 0.5741852840001229, "memory": 423829504}
+{"run": 8, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "champernowne", "seconds": 2.0742001879998497, "memory": 342716416}
+{"run": 8, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "champernowne", "seconds": 4.522396039999876, "memory": 1521602560}
+{"run": 8, "operation": "write", "name": "nsv.dump(rows, f)", "file": "source_code", "seconds": 0.056510791999698995, "memory": 3719168}
+{"run": 8, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-x4", "seconds": 4.234243594999953, "memory": 3446902784}
+{"run": 8, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights", "seconds": 0.9672623759997805, "memory": 915869696}
+{"run": 8, "operation": "read", "name": "list(csv.reader(f))", "file": "flights", "seconds": 0.8762381920000735, "memory": 372113408}
+{"run": 8, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "flights", "seconds": 0.37620443600008, "memory": 101748736}
+{"run": 8, "operation": "read", "name": "nsv.load(f), Rust", "file": "source_code", "seconds": 0.17590285300002506, "memory": 156262400}
+{"run": 8, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "dictionary", "seconds": 0.17631740000024365, "memory": 17997824}
+{"run": 8, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "source_code", "seconds": 0.14024059700022917, "memory": 116416512}
+{"run": 8, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "source_code", "seconds": 0.1734954460002882, "memory": 128679936}
+{"run": 8, "operation": "read", "name": "json.load(f)", "file": "flights-x4", "seconds": 2.261246005999965, "memory": 1692286976}
+{"run": 8, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "champernowne", "seconds": 2.167462054000225, "memory": 229376}
+{"run": 8, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x8", "seconds": 17.025007873999584, "memory": 3658739712}
+{"run": 8, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "flights", "seconds": 0.6306254109999827, "memory": 28672}
+{"run": 8, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "source_code", "seconds": 1.4253938580000067, "memory": 8126464}
+{"run": 8, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "dictionary", "seconds": 0.10042972700011887, "memory": 49152}
+{"run": 8, "operation": "read", "name": "json.load(f)", "file": "champernowne", "seconds": 3.733280412000113, "memory": 1721991168}
+{"run": 8, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-x4", "seconds": 7.271206752000126, "memory": 1828978688}
+{"run": 8, "operation": "read", "name": "nsv.load(f), pure Python", "file": "dictionary", "seconds": 0.2751336100000117, "memory": 95051776}
+{"run": 8, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x8", "seconds": 10.19444047099978, "memory": 69632}
+{"run": 8, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-4th", "seconds": 0.11468028299987054, "memory": 135168}
+{"run": 8, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights", "seconds": 1.325998599000286, "memory": 69632}
+{"run": 8, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-4th", "seconds": 0.3300583280001774, "memory": 123633664}
+{"run": 8, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "dictionary", "seconds": 0.10728643900029056, "memory": 22716416}
+{"run": 8, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-16th", "seconds": 0.04280116200015982, "memory": 135168}
+{"run": 8, "operation": "write", "name": "nsv.dump(rows, f)", "file": "champernowne", "seconds": 5.304317385000104, "memory": 143360}
+{"run": 8, "operation": "read", "name": "list(csv.reader(f))", "file": "dictionary", "seconds": 0.18427663000011307, "memory": 71540736}
+{"run": 8, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-16th", "seconds": 0.08129742600021928, "memory": 69632}
+{"run": 8, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x8", "seconds": 3.5712125659997582, "memory": 135168}
+{"run": 8, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "champernowne", "seconds": 2.5860479060002035, "memory": 135168}
+{"run": 8, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-x8", "seconds": 9.513519563000045, "memory": 2975907840}
+{"run": 8, "operation": "read", "name": "json.load(f)", "file": "flights-4th", "seconds": 0.19550106999986383, "memory": 106758144}
+{"run": 8, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-16th", "seconds": 0.05978020900010961, "memory": 55828480}
+{"run": 8, "operation": "write", "name": "csv.writer(f).writerows(rows)", "file": "source_code", "seconds": 0.3508998289998999, "memory": 4149248}
+{"run": 8, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights-16th", "seconds": 0.12205909700014672, "memory": 29356032}
+{"run": 8, "operation": "read", "name": "list(csv.reader(f))", "file": "champernowne", "seconds": 8.064441929999703, "memory": 1550819328}
+{"run": 8, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "dictionary", "seconds": 0.29670709800029726, "memory": 135168}
+{"run": 8, "operation": "write", "name": "f.write(json.dumps(rows))", "file": "source_code", "seconds": 0.2150463560001299, "memory": 118898688}
+{"run": 8, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "champernowne", "seconds": 9.550820212999952, "memory": 69632}
+{"run": 8, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-x4", "seconds": 4.886356698999862, "memory": 69632}
+{"run": 8, "operation": "write", "name": "f.write(nsv.dumps(rows)), Rust", "file": "dictionary", "seconds": 0.2102284210000107, "memory": 75104256}
+{"run": 8, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "flights-x4", "seconds": 1.7222000130000197, "memory": 135168}
+{"run": 8, "operation": "read", "name": "for row in nsv.Reader(f): pass", "file": "flights-4th", "seconds": 0.3136257950000072, "memory": 69632}
+{"run": 8, "operation": "write", "name": "nsv.dump(rows, f)", "file": "dictionary", "seconds": 0.21539611199978026, "memory": 45056}
+{"run": 8, "operation": "read", "name": "nsv.load(f), pure Python", "file": "flights", "seconds": 1.355973327999891, "memory": 465494016}
+{"run": 8, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-4th", "seconds": 0.1756966130001274, "memory": 94048256}
+{"run": 8, "operation": "read", "name": "for row in csv.reader(f): pass", "file": "source_code", "seconds": 0.187497594999968, "memory": 3407872}
+{"run": 8, "operation": "read", "name": "json.load(f)", "file": "source_code", "seconds": 0.19429129900026965, "memory": 119132160}
+{"run": 8, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "flights", "seconds": 0.7161814209998738, "memory": 85168128}
+{"run": 8, "operation": "write", "name": "f.write(nsv.dumps(rows)), pure Python", "file": "champernowne", "seconds": 4.2095560009997826, "memory": 887582720}
+{"run": 8, "operation": "read", "name": "nsv.load(f), Rust", "file": "flights-4th", "seconds": 0.2427884189996803, "memory": 230129664}
+{"run": 8, "operation": "read", "name": "list(csv.reader(f))", "file": "source_code", "seconds": 0.1984793249998802, "memory": 26476544}
+{"run": 8, "operation": "read", "name": "list(csv.reader(f))", "file": "flights-16th", "seconds": 0.03820091299985506, "memory": 22867968}
