@@ -30,9 +30,9 @@ checksum = "f8ca58f447f06ed17d5fc4043ce1b10dd205e060fb3ce5b979b8ed8e59ff3f79"
 
 [[package]]
 name = "nsv"
-version = "0.0.12"
+version = "0.0.14"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fca6b22f417de46dc8f501eafa3a1db1122ab7c9abe02e00e6cf598efbe73bc9"
+checksum = "73dd63e840d01f63e39f02e87e7896c7b46b60385b31babd6b652b838ecd9bd9"
 dependencies = [
  "memchr",
 ]
