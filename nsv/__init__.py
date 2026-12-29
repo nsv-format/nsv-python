@@ -17,8 +17,8 @@ def patch_pandas():
 
     bool_values = frozenset({'true', 'false'})
 
-    def _infer_column(col):
-        na_mask = col.isin(STR_NA_VALUES)
+    def _infer_column(col, na_values):
+        na_mask = col.isin(na_values)
         col_na = col.where(~na_mask)
 
         converted = pd.to_numeric(col_na, errors='coerce')
@@ -35,9 +35,9 @@ def patch_pandas():
 
         return col_na
 
-    def _cast_column(col, dtype):
+    def _cast_column(col, dtype, na_values):
         dtype = pd.api.types.pandas_dtype(dtype)
-        col = col.where(~col.isin(STR_NA_VALUES))
+        col = col.where(~col.isin(na_values))
         if dtype.kind == 'f':
             return col.astype(float).astype(dtype)
         if dtype.kind not in 'biu':
@@ -46,16 +46,20 @@ def patch_pandas():
         array = nullable.construct_array_type()._from_sequence_of_strings(col, dtype=nullable)
         return pd.Series(array, index=col.index).astype(dtype)
 
-    def read_nsv(filepath_or_buffer, dtype=None, encoding='utf-8', **kwargs):
+    def read_nsv(filepath_or_buffer, dtype=None, encoding='utf-8', keep_default_na=True, **kwargs):
         if isinstance(filepath_or_buffer, (str, PathLike)):
             with open(filepath_or_buffer, 'r', encoding=encoding, newline='') as f:  # CR is data
                 data = load(f)
         else:
             data = load(filepath_or_buffer)
         df = pd.DataFrame(data)
+        na_values = STR_NA_VALUES if keep_default_na else ()
         for col in df.columns:
             target = dtype.get(col) if isinstance(dtype, dict) else dtype
-            df[col] = _infer_column(df[col]) if target is None else _cast_column(df[col], target)
+            if target is None:
+                df[col] = _infer_column(df[col], na_values)
+            else:
+                df[col] = _cast_column(df[col], target, na_values)
         return df
 
     def to_nsv(self, path_or_buf=None, encoding='utf-8', header=False):
