@@ -21,7 +21,11 @@ fn loads<'py>(py: Python<'py>, s: &str) -> PyResult<Bound<'py, PyList>> {
 
 /// Serialize data to NSV string
 #[pyfunction]
-fn dumps(data: Vec<Vec<String>>) -> PyResult<String> {
+fn dumps(data: &Bound<'_, PyAny>) -> PyResult<String> {
+    let data = data
+        .try_iter()?
+        .map(|row| row?.try_iter()?.map(|cell| cell?.extract()).collect())
+        .collect::<PyResult<Vec<Vec<String>>>>()?;
     Ok(nsv::encode(&data))
 }
 
