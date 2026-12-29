@@ -227,6 +227,7 @@ class TestToNsv(unittest.TestCase):
 
     def test_unknown_argument_raises(self):
         self.assertRaises(TypeError, pd.DataFrame().to_nsv, sep=',')
+        self.assertRaises(TypeError, pd.read_nsv, StringIO('a\n\n'), sep=',')
 
     def test_no_columns(self):
         self.assertEqual(pd.DataFrame(index=range(2)).to_nsv(), '\n\n')

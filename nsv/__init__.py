@@ -46,7 +46,7 @@ def patch_pandas():
         array = nullable.construct_array_type()._from_sequence_of_strings(col, dtype=nullable)
         return pd.Series(array, index=col.index).astype(dtype)
 
-    def read_nsv(filepath_or_buffer, dtype=None, encoding='utf-8', keep_default_na=True, **kwargs):
+    def read_nsv(filepath_or_buffer, dtype=None, encoding='utf-8', keep_default_na=True):
         if isinstance(filepath_or_buffer, (str, PathLike)):
             with open(filepath_or_buffer, 'r', encoding=encoding, newline='') as f:  # CR is data
                 data = load(f)
