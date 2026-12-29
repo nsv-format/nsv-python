@@ -165,6 +165,13 @@ class TestReadNsvDtype(unittest.TestCase):
         df = pd.read_nsv(StringIO(nsv.dumps(rows)), dtype=str, keep_default_na=False)
         self.assertEqual(df.values.tolist(), rows)
 
+    def test_header(self):
+        df = pd.DataFrame({'id': ['007', 'NA'], 'n': [1, 2]})
+        df2 = pd.read_nsv(StringIO(df.to_nsv(header=True)), header=0, dtype={'id': str}, keep_default_na=False)
+        pd.testing.assert_frame_equal(df, df2)
+        for header in (True, False, 1):
+            self.assertRaises(ValueError, pd.read_nsv, StringIO('a\n\n1\n\n'), header=header)
+
     def test_dtype_mismatch_raises(self):
         for dtype, cell in [
             (bool, 'NA'), (bool, 'yes'), (bool, '2'), (int, 'NA'), (int, '1.5'), ('int8', '300'), ('Int64', 'x'),
