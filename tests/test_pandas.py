@@ -153,6 +153,18 @@ class TestReadNsvDtype(unittest.TestCase):
                 csv_df = pd.read_csv(StringIO('\n'.join(cell + ',1' for cell in cells)), header=None, dtype={0: dtype})
                 pd.testing.assert_frame_equal(nsv_df, csv_df)
 
+    def test_keep_default_na(self):
+        rows = [['NA', '1', 'NA', 'true'], ['', '2', '3', '']]
+        csv_str = '\n'.join(','.join(row) for row in rows)
+        for options in [{}, {'dtype': str}, {'dtype': {0: 'string', 1: 'Int64'}}]:
+            for keep_default_na in (True, False):
+                with self.subTest(options=options, keep_default_na=keep_default_na):
+                    nsv_df = pd.read_nsv(StringIO(nsv.dumps(rows)), keep_default_na=keep_default_na, **options)
+                    csv_df = pd.read_csv(StringIO(csv_str), header=None, keep_default_na=keep_default_na, **options)
+                    pd.testing.assert_frame_equal(nsv_df, csv_df)
+        df = pd.read_nsv(StringIO(nsv.dumps(rows)), dtype=str, keep_default_na=False)
+        self.assertEqual(df.values.tolist(), rows)
+
     def test_dtype_mismatch_raises(self):
         for dtype, cell in [
             (bool, 'NA'), (bool, 'yes'), (bool, '2'), (int, 'NA'), (int, '1.5'), ('int8', '300'), ('Int64', 'x'),
@@ -215,6 +227,7 @@ class TestToNsv(unittest.TestCase):
 
     def test_unknown_argument_raises(self):
         self.assertRaises(TypeError, pd.DataFrame().to_nsv, sep=',')
+        self.assertRaises(TypeError, pd.read_nsv, StringIO('a\n\n'), sep=',')
 
     def test_no_columns(self):
         self.assertEqual(pd.DataFrame(index=range(2)).to_nsv(), '\n\n')
