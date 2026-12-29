@@ -1,4 +1,5 @@
 use pyo3::prelude::*;
+use pyo3::pybacked::PyBackedStr;
 use pyo3::types::PyList;
 
 /// Parse NSV string into a list of lists of str
@@ -21,8 +22,13 @@ fn loads<'py>(py: Python<'py>, s: &str) -> PyResult<Bound<'py, PyList>> {
 
 /// Serialize data to NSV string
 #[pyfunction]
-fn dumps(data: Vec<Vec<String>>) -> PyResult<String> {
-    Ok(nsv::encode(&data))
+fn dumps(data: &Bound<'_, PyAny>) -> PyResult<String> {
+    let mut writer = nsv::Writer::new(Vec::new());
+    for row in data.try_iter()? {
+        let row: Vec<PyBackedStr> = row?.try_iter()?.map(|cell| cell?.extract()).collect::<PyResult<_>>()?;
+        writer.write_row(&row)?;
+    }
+    Ok(String::from_utf8(writer.into_inner())?)
 }
 
 /// A Python module implemented in Rust.

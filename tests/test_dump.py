@@ -31,6 +31,11 @@ class TestDump(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual(nsv.dumps(data), nsv.dump(data, StringIO()).getvalue())
 
+    def test_any_iterables(self):
+        for dumps in (nsv.dumps, lambda data: nsv.dump(data, StringIO()).getvalue()):
+            self.assertEqual('a\nb\n\nc\n\n', dumps(iter(row) for row in [['a', 'b'], ['c']]))
+            self.assertEqual('a\nc\n\nb\nd\n\n', dumps(zip('ab', 'cd')))
+
     def _assert_both(self, expected, data):
         self.assertEqual(expected, nsv.dumps(data))
         self.assertEqual(expected, nsv.dump(data, StringIO()).getvalue())
