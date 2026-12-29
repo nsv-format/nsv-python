@@ -165,6 +165,28 @@ class TestReadNsvDtype(unittest.TestCase):
         df = pd.read_nsv(StringIO(nsv.dumps(rows)), dtype=str, keep_default_na=False)
         self.assertEqual(df.values.tolist(), rows)
 
+    def test_header(self):
+        for rows, options in [
+            ([['a', 'b'], ['1', 'x']], {}), ([['a', 'b']], {}), ([['a', 'b', 'c'], ['1'], ['2', 'x']], {}),
+            ([['a', 'a', 'a.1', ''], ['1', '2', '3', '4']], {}), ([['x', 'y'], ['a', 'b'], ['1', '2']], {'header': 1}),
+            ([['a', 'b'], ['007', '2']], {'dtype': {'a': str}}), ([['NA', 'b'], ['NA', '']], {'keep_default_na': False}),
+        ]:
+            with self.subTest(rows=rows, options=options):
+                options = {'header': 0, **options}
+                nsv_df = pd.read_nsv(StringIO(nsv.dumps(rows)), **options)
+                csv_df = pd.read_csv(StringIO('\n'.join(','.join(row) for row in rows)), **options)
+                pd.testing.assert_frame_equal(nsv_df, csv_df.reset_index(drop=True))
+
+    def test_header_roundtrip(self):
+        df = pd.DataFrame({'id': [1, 2], 'name': ['x', None]})
+        pd.testing.assert_frame_equal(df, pd.read_nsv(StringIO(df.to_nsv(header=True)), header=0))
+
+    def test_invalid_header_raises(self):
+        for header in (True, False, -1):
+            with self.subTest(header=header):
+                self.assertRaises(ValueError, pd.read_nsv, StringIO('a\n\n1\n\n'), header=header)
+        self.assertRaises(ValueError, pd.read_nsv, StringIO('a\n\n1\n2\n\n'), header=0)  # more cells than names
+
     def test_dtype_mismatch_raises(self):
         for dtype, cell in [
             (bool, 'NA'), (bool, 'yes'), (bool, '2'), (int, 'NA'), (int, '1.5'), ('int8', '300'), ('Int64', 'x'),
