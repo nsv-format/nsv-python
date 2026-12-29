@@ -18,8 +18,6 @@ def patch_pandas():
     bool_values = frozenset({'true', 'false'})
 
     def _infer_column(col, na_values):
-        if col.empty:
-            return col.astype(object)
         na_mask = col.isin(na_values)
         col_na = col.where(~na_mask)
 
@@ -48,30 +46,15 @@ def patch_pandas():
         array = nullable.construct_array_type()._from_sequence_of_strings(col, dtype=nullable)
         return pd.Series(array, index=col.index).astype(dtype)
 
-    def _column_names(row):
-        names = [name or f'Unnamed: {i}' for i, name in enumerate(row)]
-        seen = set()
-        for i, name in enumerate(names):
-            n = 0
-            while names[i] in seen or n and names[i] in row:
-                n += 1
-                names[i] = f'{name}.{n}'
-            seen.add(names[i])
-        return names
-
     def read_nsv(filepath_or_buffer, dtype=None, encoding='utf-8', keep_default_na=True, header=None):
-        if isinstance(header, bool) or header is not None and header < 0:
-            raise ValueError('header must be None or a row number, 0 for the first one')
+        if header is not None and (header != 0 or header is False):
+            raise ValueError('header must be 0 or None')
         if isinstance(filepath_or_buffer, (str, PathLike)):
             with open(filepath_or_buffer, 'r', encoding=encoding, newline='') as f:  # CR is data
                 data = load(f)
         else:
             data = load(filepath_or_buffer)
-        if header is None:
-            df = pd.DataFrame(data)
-        else:
-            df = pd.DataFrame(data[header:]).iloc[1:].reset_index(drop=True)
-            df.columns = _column_names(data[header])
+        df = pd.DataFrame(data) if header is None else pd.DataFrame(data[1:], columns=data[0])
         na_values = STR_NA_VALUES if keep_default_na else ()
         for col in df.columns:
             target = dtype.get(col) if isinstance(dtype, dict) else dtype
