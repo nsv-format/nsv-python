@@ -13,7 +13,7 @@ else:
 
 setup(
     name="nsv",
-    version="0.2.4",
+    version="0.3.0",
     packages=["nsv"],
     description="Python implementation of the NSV (Newline-Separated Values) format",
     long_description=open("README.md").read(),
